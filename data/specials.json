@@ -1,15 +1,15 @@
 {
  "version": 1,
- "generatedAt": 1796516369225,
- "date": "2026-12-06",
+ "generatedAt": 1796602923842,
+ "date": "2026-12-07",
  "source": "steam-search-specials",
- "total": 17933,
+ "total": 17803,
  "pagesFetched": 10,
  "minDiscount": 0,
  "minReviewCount": 300,
  "rejected": {
   "discount": 0,
-  "quality": 151,
+  "quality": 143,
   "recent": 0
  },
  "currency": "CNY",
@@ -26,7 +26,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 96,
-   "reviewCount": 13164,
+   "reviewCount": 13166,
    "releaseDate": "2016 年 12 月 6 日",
    "releaseTs": 1480982400000,
    "platforms": [
@@ -72,7 +72,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 94,
-   "reviewCount": 2913,
+   "reviewCount": 2914,
    "releaseDate": "2015 年 4 月 23 日",
    "releaseTs": 1429747200000,
    "platforms": [
@@ -87,6 +87,28 @@
    "inWishlist": false
   },
   {
+   "appid": 223470,
+   "name": "POSTAL 2",
+   "discountPercent": 90,
+   "finalPrice": 4.2,
+   "originalPrice": 42,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 93,
+   "reviewCount": 8930,
+   "releaseDate": "2012 年 11 月 2 日",
+   "releaseTs": 1351814400000,
+   "platforms": [
+    "win",
+    "linux"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/223470/capsule_231x87.jpg?t=1794195312",
+   "tier": "S",
+   "score": 90.8,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 391720,
    "name": "Layers of Fear (2016)",
    "discountPercent": 90,
@@ -95,7 +117,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 93,
-   "reviewCount": 3513,
+   "reviewCount": 3514,
    "releaseDate": "2016 年 2 月 15 日",
    "releaseTs": 1455494400000,
    "platforms": [
@@ -133,29 +155,6 @@
    "inWishlist": false
   },
   {
-   "appid": 221260,
-   "name": "小小炼狱",
-   "discountPercent": 90,
-   "finalPrice": 5.8,
-   "originalPrice": 58,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 95,
-   "reviewCount": 357,
-   "releaseDate": "2012 年 11 月 19 日",
-   "releaseTs": 1353283200000,
-   "platforms": [
-    "win",
-    "mac",
-    "linux"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221260/capsule_231x87.jpg?t=1668741117",
-   "tier": "S",
-   "score": 89.6,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 35720,
    "name": "Trine 2: Complete Story",
    "discountPercent": 90,
@@ -187,7 +186,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 7930,
+   "reviewCount": 7931,
    "releaseDate": "2018 年 5 月 17 日",
    "releaseTs": 1526515200000,
    "platforms": [
@@ -209,7 +208,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 20363,
+   "reviewCount": 20369,
    "releaseDate": "2017 年 10 月 9 日",
    "releaseTs": 1507507200000,
    "platforms": [
@@ -230,7 +229,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 23938,
+   "reviewCount": 23937,
    "releaseDate": "2015 年 9 月 15 日",
    "releaseTs": 1442275200000,
    "platforms": [
@@ -253,7 +252,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 13407,
+   "reviewCount": 13415,
    "releaseDate": "2017 年 8 月 1 日",
    "releaseTs": 1501545600000,
    "platforms": [
@@ -268,29 +267,6 @@
    "inWishlist": false
   },
   {
-   "appid": 262060,
-   "name": "暗黑地牢 Darkest Dungeon",
-   "discountPercent": 85,
-   "finalPrice": 13.2,
-   "originalPrice": 88,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 91,
-   "reviewCount": 33564,
-   "releaseDate": "2016 年 1 月 19 日",
-   "releaseTs": 1453161600000,
-   "platforms": [
-    "win",
-    "mac",
-    "linux"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/262060/ab08721cad650a1a7aa2e57f9bdf318b71c43c38/capsule_231x87.jpg?t=1789168187",
-   "tier": "A",
-   "score": 86.1,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 976310,
    "name": "Mortal Kombat 11",
    "discountPercent": 90,
@@ -299,7 +275,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 85,
-   "reviewCount": 11845,
+   "reviewCount": 11851,
    "releaseDate": "2019 年 4 月 23 日",
    "releaseTs": 1555977600000,
    "platforms": [
@@ -320,7 +296,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 88,
-   "reviewCount": 676,
+   "reviewCount": 677,
    "releaseDate": "2022 年 4 月 5 日",
    "releaseTs": 1649116800000,
    "platforms": [
@@ -333,6 +309,29 @@
    "inWishlist": false
   },
   {
+   "appid": 761620,
+   "name": "Beholder 2",
+   "discountPercent": 90,
+   "finalPrice": 6.8,
+   "originalPrice": 68,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 86,
+   "reviewCount": 1694,
+   "releaseDate": "2018 年 12 月 4 日",
+   "releaseTs": 1543881600000,
+   "platforms": [
+    "win",
+    "mac",
+    "linux"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/761620/capsule_231x87.jpg?t=1796546002",
+   "tier": "S",
+   "score": 85.7,
+   "alreadyOwned": true,
+   "inWishlist": false
+  },
+  {
    "appid": 883710,
    "name": "Resident Evil 2",
    "discountPercent": 80,
@@ -341,7 +340,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 96,
-   "reviewCount": 30845,
+   "reviewCount": 30853,
    "releaseDate": "2019 年 1 月 24 日",
    "releaseTs": 1548288000000,
    "platforms": [
@@ -383,7 +382,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 84,
-   "reviewCount": 3076,
+   "reviewCount": 3077,
    "releaseDate": "2019 年 4 月 29 日",
    "releaseTs": 1556496000000,
    "platforms": [
@@ -394,27 +393,6 @@
    "score": 85.1,
    "alreadyOwned": false,
    "inWishlist": true
-  },
-  {
-   "appid": 792300,
-   "name": "The Beast Inside",
-   "discountPercent": 90,
-   "finalPrice": 9.2,
-   "originalPrice": 92,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 84,
-   "reviewCount": 3187,
-   "releaseDate": "2019 年 10 月 17 日",
-   "releaseTs": 1571270400000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/792300/capsule_231x87.jpg?t=1669227434",
-   "tier": "S",
-   "score": 85.1,
-   "alreadyOwned": true,
-   "inWishlist": false
   },
   {
    "appid": 1016920,
@@ -469,7 +447,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 84,
-   "reviewCount": 1254,
+   "reviewCount": 1257,
    "releaseDate": "2023 年 10 月 13 日",
    "releaseTs": 1697155200000,
    "platforms": [
@@ -491,7 +469,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 7507,
+   "reviewCount": 7514,
    "releaseDate": "2022 年 1 月 20 日",
    "releaseTs": 1642636800000,
    "platforms": [
@@ -503,6 +481,48 @@
    "score": 84.2,
    "alreadyOwned": false,
    "inWishlist": true
+  },
+  {
+   "appid": 1122340,
+   "name": "Chef Life: A Restaurant Simulator",
+   "discountPercent": 90,
+   "finalPrice": 10.8,
+   "originalPrice": 108,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 85,
+   "reviewCount": 681,
+   "releaseDate": "2023 年 2 月 23 日",
+   "releaseTs": 1677110400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1122340/capsule_231x87.jpg?t=1764149285",
+   "tier": "S",
+   "score": 84.2,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 971690,
+   "name": "Cake Bash",
+   "discountPercent": 90,
+   "finalPrice": 7,
+   "originalPrice": 70,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 85,
+   "reviewCount": 563,
+   "releaseDate": "2020 年 10 月 14 日",
+   "releaseTs": 1602633600000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/971690/5898ff824f0f7decbba97431920dc2680199ef20/capsule_231x87.jpg?t=1752681546",
+   "tier": "S",
+   "score": 84.1,
+   "alreadyOwned": false,
+   "inWishlist": false
   },
   {
    "appid": 108710,
@@ -555,7 +575,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 1604,
+   "reviewCount": 1607,
    "releaseDate": "2024 年 10 月 8 日",
    "releaseTs": 1728345600000,
    "platforms": [
@@ -576,7 +596,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 98,
-   "reviewCount": 6327,
+   "reviewCount": 6329,
    "releaseDate": "2020 年 3 月 23 日",
    "releaseTs": 1584921600000,
    "platforms": [
@@ -597,7 +617,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 9470,
+   "reviewCount": 9475,
    "releaseDate": "2018 年 12 月 17 日",
    "releaseTs": 1545004800000,
    "platforms": [
@@ -605,29 +625,6 @@
     "mac"
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/capsule_231x87.jpg?t=1782123772",
-   "tier": "A",
-   "score": 83.2,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 282140,
-   "name": "SOMA",
-   "discountPercent": 80,
-   "finalPrice": 21.6,
-   "originalPrice": 108,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 93,
-   "reviewCount": 2356,
-   "releaseDate": "2015 年 9 月 21 日",
-   "releaseTs": 1442793600000,
-   "platforms": [
-    "win",
-    "mac",
-    "linux"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/282140/c0bc2d011b98cdcd7c4c57f140a604da13014932/capsule_231x87.jpg?t=1786607913",
    "tier": "A",
    "score": 83.2,
    "alreadyOwned": false,
@@ -642,7 +639,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 26893,
+   "reviewCount": 26915,
    "releaseDate": "2023 年 2 月 10 日",
    "releaseTs": 1675987200000,
    "platforms": [
@@ -684,7 +681,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 26126,
+   "reviewCount": 26134,
    "releaseDate": "2018 年 1 月 25 日",
    "releaseTs": 1516838400000,
    "platforms": [
@@ -707,7 +704,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 76892,
+   "reviewCount": 76899,
    "releaseDate": "2019 年 1 月 23 日",
    "releaseTs": 1548201600000,
    "platforms": [
@@ -730,7 +727,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 17708,
+   "reviewCount": 17712,
    "releaseDate": "2019 年 4 月 9 日",
    "releaseTs": 1554768000000,
    "platforms": [
@@ -751,7 +748,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 41003,
+   "reviewCount": 41044,
    "releaseDate": "2019 年 1 月 24 日",
    "releaseTs": 1548288000000,
    "platforms": [
@@ -764,27 +761,6 @@
    "inWishlist": false
   },
   {
-   "appid": 815370,
-   "name": "绿色地狱",
-   "discountPercent": 90,
-   "finalPrice": 8.7,
-   "originalPrice": 87,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 79,
-   "reviewCount": 16704,
-   "releaseDate": "2019 年 9 月 5 日",
-   "releaseTs": 1567641600000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/6cd4d1f20d34cd1346e0fc93ee354f8f9ac7bcf8/capsule_231x87_schinese.jpg?t=1783077147",
-   "tier": "S",
-   "score": 82.4,
-   "alreadyOwned": false,
-   "inWishlist": true
-  },
-  {
    "appid": 640590,
    "name": "The LEGO® NINJAGO® Movie Video Game",
    "discountPercent": 85,
@@ -793,7 +769,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 86,
-   "reviewCount": 1976,
+   "reviewCount": 1979,
    "releaseDate": "2017 年 9 月 22 日",
    "releaseTs": 1506038400000,
    "platforms": [
@@ -814,7 +790,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 15041,
+   "reviewCount": 15044,
    "releaseDate": "2015 年 6 月 23 日",
    "releaseTs": 1435017600000,
    "platforms": [
@@ -835,7 +811,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 16035,
+   "reviewCount": 16037,
    "releaseDate": "2019 年 1 月 15 日",
    "releaseTs": 1547510400000,
    "platforms": [
@@ -857,7 +833,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 10146,
+   "reviewCount": 10147,
    "releaseDate": "2016 年 11 月 17 日",
    "releaseTs": 1479340800000,
    "platforms": [
@@ -879,7 +855,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 84,
-   "reviewCount": 54639,
+   "reviewCount": 54651,
    "releaseDate": "2017 年 2 月 16 日",
    "releaseTs": 1487203200000,
    "platforms": [
@@ -892,6 +868,27 @@
    "inWishlist": false
   },
   {
+   "appid": 1796220,
+   "name": "莱卡：鲜血铸就",
+   "discountPercent": 85,
+   "finalPrice": 11.4,
+   "originalPrice": 76,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 86,
+   "reviewCount": 942,
+   "releaseDate": "2023 年 10 月 19 日",
+   "releaseTs": 1697673600000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1796220/d0cea11c4f9c0218a15fe99b5ec2c0453ddab1ca/capsule_231x87.jpg?t=1790618048",
+   "tier": "A",
+   "score": 81.6,
+   "alreadyOwned": false,
+   "inWishlist": true
+  },
+  {
    "appid": 249130,
    "name": "LEGO® Marvel™ Super Heroes",
    "discountPercent": 80,
@@ -900,7 +897,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 723,
+   "reviewCount": 722,
    "releaseDate": "2013 年 11 月 15 日",
    "releaseTs": 1384473600000,
    "platforms": [
@@ -921,7 +918,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 95,
-   "reviewCount": 16533,
+   "reviewCount": 16537,
    "releaseDate": "2021 年 5 月 7 日",
    "releaseTs": 1620345600000,
    "platforms": [
@@ -942,7 +939,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 83,
-   "reviewCount": 3709,
+   "reviewCount": 3708,
    "releaseDate": "2020 年 10 月 8 日",
    "releaseTs": 1602115200000,
    "platforms": [
@@ -963,7 +960,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 73,
-   "reviewCount": 1036,
+   "reviewCount": 1046,
    "releaseDate": "2023 年 5 月 11 日",
    "releaseTs": 1683763200000,
    "platforms": [
@@ -984,7 +981,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 78,
-   "reviewCount": 1612,
+   "reviewCount": 1614,
    "releaseDate": "2021 年 9 月 16 日",
    "releaseTs": 1631750400000,
    "platforms": [
@@ -1005,7 +1002,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 78,
-   "reviewCount": 1589,
+   "reviewCount": 1590,
    "releaseDate": "2023 年 11 月 2 日",
    "releaseTs": 1698883200000,
    "platforms": [
@@ -1027,7 +1024,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 7827,
+   "reviewCount": 7829,
    "releaseDate": "2020 年 8 月 27 日",
    "releaseTs": 1598486400000,
    "platforms": [
@@ -1041,6 +1038,27 @@
    "inWishlist": false
   },
   {
+   "appid": 1291010,
+   "name": "小兵大战 - Warpips",
+   "discountPercent": 85,
+   "finalPrice": 12,
+   "originalPrice": 80,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 84,
+   "reviewCount": 1078,
+   "releaseDate": "2022 年 4 月 21 日",
+   "releaseTs": 1650499200000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1291010/capsule_231x87_schinese.jpg?t=1793983066",
+   "tier": "A",
+   "score": 80.6,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 2201320,
    "name": "Date Everything!",
    "discountPercent": 75,
@@ -1049,7 +1067,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 93,
-   "reviewCount": 6828,
+   "reviewCount": 6835,
    "releaseDate": "2025 年 6 月 17 日",
    "releaseTs": 1750118400000,
    "platforms": [
@@ -1062,27 +1080,6 @@
    "inWishlist": false
   },
   {
-   "appid": 367500,
-   "name": "Dragon's Dogma: Dark Arisen",
-   "discountPercent": 84,
-   "finalPrice": 23.68,
-   "originalPrice": 148,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 83,
-   "reviewCount": 2791,
-   "releaseDate": "2016 年 1 月 15 日",
-   "releaseTs": 1452816000000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367500/capsule_231x87.jpg?t=1768870344",
-   "tier": "A",
-   "score": 80.2,
-   "alreadyOwned": true,
-   "inWishlist": false
-  },
-  {
    "appid": 632470,
    "name": "Disco Elysium - The Final Cut",
    "discountPercent": 75,
@@ -1091,7 +1088,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 22149,
+   "reviewCount": 22151,
    "releaseDate": "2019 年 10 月 15 日",
    "releaseTs": 1571097600000,
    "platforms": [
@@ -1113,7 +1110,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 86,
-   "reviewCount": 9917,
+   "reviewCount": 9932,
    "releaseDate": "2018 年 12 月 11 日",
    "releaseTs": 1544486400000,
    "platforms": [
@@ -1151,6 +1148,27 @@
    "inWishlist": false
   },
   {
+   "appid": 2414270,
+   "name": "Sunderfolk",
+   "discountPercent": 75,
+   "finalPrice": 62,
+   "originalPrice": 248,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 93,
+   "reviewCount": 1967,
+   "releaseDate": "2025 年 4 月 23 日",
+   "releaseTs": 1745366400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2414270/60c0c3f09f2e84a5b66b31faf8e488fbf1890480/capsule_231x87.jpg?t=1796320289",
+   "tier": "A",
+   "score": 79.5,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 774361,
    "name": "Blasphemous",
    "discountPercent": 90,
@@ -1159,7 +1177,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 74,
-   "reviewCount": 7182,
+   "reviewCount": 7184,
    "releaseDate": "2019 年 9 月 10 日",
    "releaseTs": 1568073600000,
    "platforms": [
@@ -1238,6 +1256,27 @@
    "inWishlist": false
   },
   {
+   "appid": 1135910,
+   "name": "Hunting Simulator 2",
+   "discountPercent": 95,
+   "finalPrice": 3.85,
+   "originalPrice": 77,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 70,
+   "reviewCount": 987,
+   "releaseDate": "2020 年 7 月 16 日",
+   "releaseTs": 1594857600000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1135910/capsule_231x87_schinese.jpg?t=1778174003",
+   "tier": "S",
+   "score": 79.1,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 391730,
    "name": "崩溃大陆",
    "discountPercent": 74,
@@ -1246,7 +1285,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 3414,
+   "reviewCount": 3415,
    "releaseDate": "2016 年 1 月 21 日",
    "releaseTs": 1453334400000,
    "platforms": [
@@ -1267,7 +1306,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 74,
-   "reviewCount": 2055,
+   "reviewCount": 2056,
    "releaseDate": "2022 年 10 月 14 日",
    "releaseTs": 1665705600000,
    "platforms": [
@@ -1280,28 +1319,6 @@
    "inWishlist": false
   },
   {
-   "appid": 391570,
-   "name": "UNDERTALE Soundtrack",
-   "discountPercent": 70,
-   "finalPrice": 10.8,
-   "originalPrice": 36,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 97,
-   "reviewCount": 2220,
-   "releaseDate": "2015 年 9 月 15 日",
-   "releaseTs": 1442275200000,
-   "platforms": [
-    "win",
-    "mac"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/391570/capsule_231x87.jpg?t=1447377370",
-   "tier": "B",
-   "score": 78.6,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 1174180,
    "name": "Red Dead Redemption 2",
    "discountPercent": 75,
@@ -1310,7 +1327,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 245615,
+   "reviewCount": 245734,
    "releaseDate": "2019 年 12 月 5 日",
    "releaseTs": 1575504000000,
    "platforms": [
@@ -1331,7 +1348,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 73,
-   "reviewCount": 2857,
+   "reviewCount": 2858,
    "releaseDate": "2024 年 9 月 3 日",
    "releaseTs": 1725321600000,
    "platforms": [
@@ -1352,7 +1369,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 84,
-   "reviewCount": 4948,
+   "reviewCount": 4949,
    "releaseDate": "2014 年 2 月 25 日",
    "releaseTs": 1393286400000,
    "platforms": [
@@ -1382,6 +1399,28 @@
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/880950/capsule_231x87.jpg?t=1651693343",
    "tier": "B",
    "score": 78.2,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 829110,
+   "name": "LEGO® DC Super-Villains",
+   "discountPercent": 85,
+   "finalPrice": 17.4,
+   "originalPrice": 116,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 81,
+   "reviewCount": 408,
+   "releaseDate": "2018 年 10 月 16 日",
+   "releaseTs": 1539648000000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/829110/capsule_231x87.jpg?t=1793897679",
+   "tier": "A",
+   "score": 77.8,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -1457,7 +1496,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 85,
-   "reviewCount": 796,
+   "reviewCount": 798,
    "releaseDate": "2023 年 6 月 21 日",
    "releaseTs": 1687305600000,
    "platforms": [
@@ -1478,7 +1517,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 88,
-   "reviewCount": 4245,
+   "reviewCount": 4247,
    "releaseDate": "2014 年 2 月 27 日",
    "releaseTs": 1393459200000,
    "platforms": [
@@ -1499,7 +1538,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 3287,
+   "reviewCount": 3303,
    "releaseDate": "2024 年 10 月 7 日",
    "releaseTs": 1728259200000,
    "platforms": [
@@ -1541,7 +1580,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 1608,
+   "reviewCount": 1610,
    "releaseDate": "2015 年 1 月 19 日",
    "releaseTs": 1421625600000,
    "platforms": [
@@ -1562,7 +1601,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 3400,
+   "reviewCount": 3404,
    "releaseDate": "2023 年 6 月 29 日",
    "releaseTs": 1687996800000,
    "platforms": [
@@ -1583,7 +1622,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 93,
-   "reviewCount": 32235,
+   "reviewCount": 32240,
    "releaseDate": "2020 年 5 月 13 日",
    "releaseTs": 1589328000000,
    "platforms": [
@@ -1594,6 +1633,28 @@
    "score": 76.8,
    "alreadyOwned": false,
    "inWishlist": true
+  },
+  {
+   "appid": 1120320,
+   "name": "盖房模拟器",
+   "discountPercent": 90,
+   "finalPrice": 7.6,
+   "originalPrice": 76,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 71,
+   "reviewCount": 1674,
+   "releaseDate": "2022 年 6 月 9 日",
+   "releaseTs": 1654732800000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1120320/capsule_231x87_schinese.jpg?t=1796492618",
+   "tier": "S",
+   "score": 76.7,
+   "alreadyOwned": false,
+   "inWishlist": false
   },
   {
    "appid": 1321440,
@@ -1626,7 +1687,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 10831,
+   "reviewCount": 10832,
    "releaseDate": "2019 年 11 月 5 日",
    "releaseTs": 1572912000000,
    "platforms": [
@@ -1660,6 +1721,27 @@
    "inWishlist": false
   },
   {
+   "appid": 359840,
+   "name": "Shift Happens",
+   "discountPercent": 90,
+   "finalPrice": 9.5,
+   "originalPrice": 95,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 71,
+   "reviewCount": 1194,
+   "releaseDate": "2017 年 2 月 22 日",
+   "releaseTs": 1487721600000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359840/capsule_231x87.jpg?t=1789381690",
+   "tier": "S",
+   "score": 76.4,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 1432050,
    "name": "小人物拯救世界 Nobody Saves the World",
    "discountPercent": 75,
@@ -1681,6 +1763,27 @@
    "inWishlist": false
   },
   {
+   "appid": 2051120,
+   "name": "HOT WHEELS UNLEASHED™ 2 - Turbocharged",
+   "discountPercent": 85,
+   "finalPrice": 29.85,
+   "originalPrice": 199,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 77,
+   "reviewCount": 1003,
+   "releaseDate": "2023 年 10 月 19 日",
+   "releaseTs": 1697673600000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2051120/capsule_231x87.jpg?t=1785493588",
+   "tier": "A",
+   "score": 76.3,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 234080,
    "name": "Castlevania: Lords of Shadow – Ultimate Edition",
    "discountPercent": 80,
@@ -1689,7 +1792,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 8147,
+   "reviewCount": 8151,
    "releaseDate": "2013 年 8 月 27 日",
    "releaseTs": 1377561600000,
    "platforms": [
@@ -1732,7 +1835,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 74,
-   "reviewCount": 4722,
+   "reviewCount": 4723,
    "releaseDate": "2012 年 4 月 16 日",
    "releaseTs": 1334534400000,
    "platforms": [
@@ -1797,7 +1900,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 1847,
+   "reviewCount": 1852,
    "releaseDate": "2021 年 8 月 24 日",
    "releaseTs": 1629763200000,
    "platforms": [
@@ -1820,7 +1923,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 85,
-   "reviewCount": 3911,
+   "reviewCount": 3913,
    "releaseDate": "2009 年 9 月 15 日",
    "releaseTs": 1252972800000,
    "platforms": [
@@ -1841,7 +1944,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 79,
-   "reviewCount": 17184,
+   "reviewCount": 17190,
    "releaseDate": "2019 年 1 月 24 日",
    "releaseTs": 1548288000000,
    "platforms": [
@@ -1869,6 +1972,28 @@
     "win"
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/209000/capsule_231x87.jpg?t=1746562474",
+   "tier": "A",
+   "score": 75,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 1509510,
+   "name": "部落幸存者",
+   "discountPercent": 75,
+   "finalPrice": 18,
+   "originalPrice": 72,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 85,
+   "reviewCount": 2681,
+   "releaseDate": "2022 年 10 月 24 日",
+   "releaseTs": 1666569600000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1509510/capsule_231x87.jpg?t=1790929457",
    "tier": "A",
    "score": 75,
    "alreadyOwned": false,
@@ -1904,7 +2029,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 85,
-   "reviewCount": 114960,
+   "reviewCount": 114965,
    "releaseDate": "2018 年 8 月 9 日",
    "releaseTs": 1533772800000,
    "platforms": [
@@ -1925,7 +2050,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 85,
-   "reviewCount": 1681,
+   "reviewCount": 1682,
    "releaseDate": "2019 年 3 月 29 日",
    "releaseTs": 1553817600000,
    "platforms": [
@@ -1961,6 +2086,27 @@
    "inWishlist": false
   },
   {
+   "appid": 480650,
+   "name": "Yu-Gi-Oh! Legacy of the Duelist",
+   "discountPercent": 75,
+   "finalPrice": 17,
+   "originalPrice": 68,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 83,
+   "reviewCount": 4489,
+   "releaseDate": "2016 年 12 月 7 日",
+   "releaseTs": 1481068800000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/480650/capsule_231x87.jpg?t=1737487867",
+   "tier": "A",
+   "score": 74.3,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 222480,
    "name": "Resident Evil Revelations",
    "discountPercent": 75,
@@ -1990,7 +2136,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 95,
-   "reviewCount": 2958,
+   "reviewCount": 2960,
    "releaseDate": "2022 年 6 月 10 日",
    "releaseTs": 1654819200000,
    "platforms": [
@@ -2011,7 +2157,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 94,
-   "reviewCount": 2618,
+   "reviewCount": 2619,
    "releaseDate": "2018 年 1 月 16 日",
    "releaseTs": 1516060800000,
    "platforms": [
@@ -2032,7 +2178,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 14616,
+   "reviewCount": 14620,
    "releaseDate": "2017 年 8 月 1 日",
    "releaseTs": 1501545600000,
    "platforms": [
@@ -2055,7 +2201,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 3976,
+   "reviewCount": 3978,
    "releaseDate": "2020 年 3 月 24 日",
    "releaseTs": 1585008000000,
    "platforms": [
@@ -2076,7 +2222,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 76,
-   "reviewCount": 22796,
+   "reviewCount": 22797,
    "releaseDate": "2022 年 1 月 12 日",
    "releaseTs": 1641945600000,
    "platforms": [
@@ -2089,6 +2235,29 @@
    "inWishlist": false
   },
   {
+   "appid": 2276980,
+   "name": "面容采集者 (FACEMINER)",
+   "discountPercent": 70,
+   "finalPrice": 9.9,
+   "originalPrice": 33,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 89,
+   "reviewCount": 1632,
+   "releaseDate": "2025 年 2 月 27 日",
+   "releaseTs": 1740614400000,
+   "platforms": [
+    "win",
+    "mac",
+    "linux"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2276980/7b5bd4ee8edca7f4e6d1841ed0b13964171186ca/capsule_231x87.jpg?t=1796493773",
+   "tier": "B",
+   "score": 73.5,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 460920,
    "name": "Steep™",
    "discountPercent": 85,
@@ -2097,7 +2266,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 70,
-   "reviewCount": 7734,
+   "reviewCount": 7732,
    "releaseDate": "2016 年 12 月 2 日",
    "releaseTs": 1480636800000,
    "platforms": [
@@ -2118,7 +2287,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 3540,
+   "reviewCount": 3542,
    "releaseDate": "2021 年 11 月 9 日",
    "releaseTs": 1636416000000,
    "platforms": [
@@ -2183,7 +2352,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 81,
-   "reviewCount": 9173,
+   "reviewCount": 9174,
    "releaseDate": "2021 年 12 月 9 日",
    "releaseTs": 1639008000000,
    "platforms": [
@@ -2204,7 +2373,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 76,
-   "reviewCount": 2156,
+   "reviewCount": 2157,
    "releaseDate": "2014 年 9 月 5 日",
    "releaseTs": 1409875200000,
    "platforms": [
@@ -2217,27 +2386,6 @@
    "inWishlist": false
   },
   {
-   "appid": 1622910,
-   "name": "Still Wakes the Deep",
-   "discountPercent": 75,
-   "finalPrice": 32,
-   "originalPrice": 128,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 84,
-   "reviewCount": 527,
-   "releaseDate": "2024 年 6 月 18 日",
-   "releaseTs": 1718668800000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1622910/74e6db81ddca29fc1c07caee1e4abf9188b6aa84/capsule_231x87.jpg?t=1786719937",
-   "tier": "A",
-   "score": 72.9,
-   "alreadyOwned": false,
-   "inWishlist": true
-  },
-  {
    "appid": 1230140,
    "name": "ATRI -My Dear Moments-",
    "discountPercent": 60,
@@ -2246,7 +2394,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 98,
-   "reviewCount": 18838,
+   "reviewCount": 18844,
    "releaseDate": "2020 年 6 月 18 日",
    "releaseTs": 1592438400000,
    "platforms": [
@@ -2267,7 +2415,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 1546,
+   "reviewCount": 1547,
    "releaseDate": "2022 年 9 月 27 日",
    "releaseTs": 1664236800000,
    "platforms": [
@@ -2290,7 +2438,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 11491,
+   "reviewCount": 11494,
    "releaseDate": "2013 年 3 月 21 日",
    "releaseTs": 1363824000000,
    "platforms": [
@@ -2311,7 +2459,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 2696,
+   "reviewCount": 2698,
    "releaseDate": "2023 年 8 月 24 日",
    "releaseTs": 1692835200000,
    "platforms": [
@@ -2353,7 +2501,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 1688,
+   "reviewCount": 1689,
    "releaseDate": "2024 年 6 月 13 日",
    "releaseTs": 1718236800000,
    "platforms": [
@@ -2374,7 +2522,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 96,
-   "reviewCount": 5859,
+   "reviewCount": 5861,
    "releaseDate": "2020 年 11 月 5 日",
    "releaseTs": 1604534400000,
    "platforms": [
@@ -2418,7 +2566,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 2800,
+   "reviewCount": 2801,
    "releaseDate": "2023 年 7 月 26 日",
    "releaseTs": 1690329600000,
    "platforms": [
@@ -2439,7 +2587,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 95,
-   "reviewCount": 13527,
+   "reviewCount": 13529,
    "releaseDate": "2018 年 12 月 6 日",
    "releaseTs": 1544054400000,
    "platforms": [
@@ -2460,7 +2608,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 95,
-   "reviewCount": 17517,
+   "reviewCount": 17523,
    "releaseDate": "2017 年 1 月 23 日",
    "releaseTs": 1485129600000,
    "platforms": [
@@ -2502,7 +2650,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 81,
-   "reviewCount": 3852,
+   "reviewCount": 3853,
    "releaseDate": "2023 年 4 月 12 日",
    "releaseTs": 1681257600000,
    "platforms": [
@@ -2523,7 +2671,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 83,
-   "reviewCount": 33821,
+   "reviewCount": 33823,
    "releaseDate": "2016 年 5 月 9 日",
    "releaseTs": 1462752000000,
    "platforms": [
@@ -2567,7 +2715,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 77,
-   "reviewCount": 5285,
+   "reviewCount": 5286,
    "releaseDate": "2016 年 2 月 29 日",
    "releaseTs": 1456704000000,
    "platforms": [
@@ -2609,7 +2757,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 86,
-   "reviewCount": 7663,
+   "reviewCount": 7664,
    "releaseDate": "2021 年 5 月 13 日",
    "releaseTs": 1620864000000,
    "platforms": [
@@ -2631,7 +2779,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 94,
-   "reviewCount": 195495,
+   "reviewCount": 195509,
    "releaseDate": "2015 年 5 月 18 日",
    "releaseTs": 1431907200000,
    "platforms": [
@@ -2652,37 +2800,16 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 83,
-   "reviewCount": 1935,
+   "reviewCount": 1937,
    "releaseDate": "2024 年 11 月 8 日",
    "releaseTs": 1731024000000,
    "platforms": [
     "win",
     "linux"
    ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1481170/2ed920aa54cb8e0329ae2f06d03d1c0d368f6bf1/capsule_231x87.jpg?t=1796409518",
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1481170/2ed920aa54cb8e0329ae2f06d03d1c0d368f6bf1/capsule_231x87.jpg?t=1796562578",
    "tier": "B",
    "score": 70,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 920571,
-   "name": "Resident Evil 2 - All In-game Rewards Unlocked",
-   "discountPercent": 60,
-   "finalPrice": 10,
-   "originalPrice": 25,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 95,
-   "reviewCount": 1265,
-   "releaseDate": "2019 年 4 月 4 日",
-   "releaseTs": 1554336000000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/920571/capsule_231x87.jpg?t=1592792617",
-   "tier": "B",
-   "score": 69.8,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -2710,28 +2837,6 @@
    "inWishlist": false
   },
   {
-   "appid": 867210,
-   "name": "征服之歌",
-   "discountPercent": 75,
-   "finalPrice": 27.5,
-   "originalPrice": 110,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 78,
-   "reviewCount": 814,
-   "releaseDate": "2024 年 5 月 20 日",
-   "releaseTs": 1716163200000,
-   "platforms": [
-    "win",
-    "mac"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/867210/capsule_231x87_schinese.jpg?t=1796207988",
-   "tier": "A",
-   "score": 69.7,
-   "alreadyOwned": false,
-   "inWishlist": true
-  },
-  {
    "appid": 204100,
    "name": "Max Payne 3",
    "discountPercent": 70,
@@ -2740,7 +2845,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 1850,
+   "reviewCount": 1849,
    "releaseDate": "2012 年 5 月 31 日",
    "releaseTs": 1338422400000,
    "platforms": [
@@ -2761,7 +2866,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 72,
-   "reviewCount": 479,
+   "reviewCount": 481,
    "releaseDate": "2023 年 8 月 15 日",
    "releaseTs": 1692057600000,
    "platforms": [
@@ -2774,27 +2879,6 @@
    "inWishlist": false
   },
   {
-   "appid": 1161580,
-   "name": "迷走深空：碎舰师",
-   "discountPercent": 70,
-   "finalPrice": 44.7,
-   "originalPrice": 149,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 83,
-   "reviewCount": 764,
-   "releaseDate": "2022 年 5 月 24 日",
-   "releaseTs": 1653350400000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1161580/capsule_231x87.jpg?t=1796247528",
-   "tier": "B",
-   "score": 69.1,
-   "alreadyOwned": false,
-   "inWishlist": true
-  },
-  {
    "appid": 1091500,
    "name": "赛博朋克 2077",
    "discountPercent": 70,
@@ -2803,7 +2887,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 205191,
+   "reviewCount": 205248,
    "releaseDate": "2020 年 12 月 9 日",
    "releaseTs": 1607472000000,
    "platforms": [
@@ -2814,6 +2898,28 @@
    "tier": "B",
    "score": 69,
    "alreadyOwned": true,
+   "inWishlist": false
+  },
+  {
+   "appid": 1574820,
+   "name": "Until Then",
+   "discountPercent": 70,
+   "finalPrice": 22.8,
+   "originalPrice": 76,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 82,
+   "reviewCount": 865,
+   "releaseDate": "2024 年 6 月 25 日",
+   "releaseTs": 1719273600000,
+   "platforms": [
+    "win",
+    "linux"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1574820/capsule_231x87.jpg?t=1792006715",
+   "tier": "B",
+   "score": 68.7,
+   "alreadyOwned": false,
    "inWishlist": false
   },
   {
@@ -2867,7 +2973,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 84,
-   "reviewCount": 917,
+   "reviewCount": 921,
    "releaseDate": "2023 年 12 月 14 日",
    "releaseTs": 1702512000000,
    "platforms": [
@@ -2931,7 +3037,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 72,
-   "reviewCount": 2946,
+   "reviewCount": 2950,
    "releaseDate": "2021 年 3 月 23 日",
    "releaseTs": 1616457600000,
    "platforms": [
@@ -2952,7 +3058,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 3255,
+   "reviewCount": 3258,
    "releaseDate": "2023 年 3 月 30 日",
    "releaseTs": 1680134400000,
    "platforms": [
@@ -2974,7 +3080,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 75,
-   "reviewCount": 2564,
+   "reviewCount": 2575,
    "releaseDate": "2025 年 9 月 24 日",
    "releaseTs": 1758672000000,
    "platforms": [
@@ -2995,7 +3101,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 72,
-   "reviewCount": 1734,
+   "reviewCount": 1735,
    "releaseDate": "2022 年 12 月 5 日",
    "releaseTs": 1670198400000,
    "platforms": [
@@ -3010,25 +3116,23 @@
    "inWishlist": false
   },
   {
-   "appid": 795420,
-   "name": "The Darkside Detective: A Fumble in the Dark",
-   "discountPercent": 55,
-   "finalPrice": 23.85,
-   "originalPrice": 53,
+   "appid": 1887840,
+   "name": "蟹蟹寻宝奇遇",
+   "discountPercent": 60,
+   "finalPrice": 39.2,
+   "originalPrice": 98,
    "currency": "CNY",
    "reviewSummary": "positive",
-   "reviewPct": 95,
-   "reviewCount": 1656,
-   "releaseDate": "2021 年 4 月 15 日",
-   "releaseTs": 1618444800000,
+   "reviewPct": 88,
+   "reviewCount": 4358,
+   "releaseDate": "2024 年 4 月 25 日",
+   "releaseTs": 1714003200000,
    "platforms": [
-    "win",
-    "mac",
-    "linux"
+    "win"
    ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/795420/98e049806b8ad315ab6a9d18bd5edf7b24e513df/capsule_231x87.jpg?t=1790982062",
-   "tier": "C",
-   "score": 66.6,
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1887840/capsule_231x87_schinese.jpg?t=1785949147",
+   "tier": "B",
+   "score": 66.8,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -3041,7 +3145,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 98,
-   "reviewCount": 11132,
+   "reviewCount": 11142,
    "releaseDate": "2023 年 9 月 5 日",
    "releaseTs": 1693872000000,
    "platforms": [
@@ -3075,25 +3179,23 @@
    "inWishlist": false
   },
   {
-   "appid": 368390,
-   "name": "The Darkside Detective",
-   "discountPercent": 55,
-   "finalPrice": 23.85,
-   "originalPrice": 53,
+   "appid": 2989180,
+   "name": "Darwin's Paradox!",
+   "discountPercent": 60,
+   "finalPrice": 71.6,
+   "originalPrice": 179,
    "currency": "CNY",
    "reviewSummary": "positive",
-   "reviewPct": 94,
-   "reviewCount": 1158,
-   "releaseDate": "2017 年 7 月 27 日",
-   "releaseTs": 1501113600000,
+   "reviewPct": 88,
+   "reviewCount": 1013,
+   "releaseDate": "2026 年 4 月 2 日",
+   "releaseTs": 1775088000000,
    "platforms": [
-    "win",
-    "mac",
-    "linux"
+    "win"
    ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368390/af7ff957fc75b1690ec5c3081aad6591f9691f89/capsule_231x87_schinese.jpg?t=1790982153",
-   "tier": "C",
-   "score": 65.6,
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2989180/85e634c779471ff86f90a844bca712f488a7b13c/capsule_231x87.jpg?t=1775773471",
+   "tier": "B",
+   "score": 65.4,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -3106,7 +3208,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 55601,
+   "reviewCount": 55614,
    "releaseDate": "2018 年 8 月 6 日",
    "releaseTs": 1533513600000,
    "platforms": [
@@ -3121,6 +3223,27 @@
    "inWishlist": true
   },
   {
+   "appid": 3013550,
+   "name": "Yu-Gi-Oh! EARLY DAYS COLLECTION",
+   "discountPercent": 70,
+   "finalPrice": 50.4,
+   "originalPrice": 168,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 77,
+   "reviewCount": 468,
+   "releaseDate": "2025 年 2 月 27 日",
+   "releaseTs": 1740614400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3013550/cebf267f45637b412743a557121ebbff13e889fa/capsule_231x87.jpg?t=1740682738",
+   "tier": "B",
+   "score": 65.1,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 2644610,
    "name": "蠕行的恐惧：克苏鲁选集",
    "discountPercent": 75,
@@ -3129,7 +3252,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 70,
-   "reviewCount": 786,
+   "reviewCount": 787,
    "releaseDate": "2024 年 11 月 11 日",
    "releaseTs": 1731283200000,
    "platforms": [
@@ -3150,7 +3273,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 86,
-   "reviewCount": 1319,
+   "reviewCount": 1320,
    "releaseDate": "2025 年 4 月 10 日",
    "releaseTs": 1744243200000,
    "platforms": [
@@ -3171,7 +3294,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 5568,
+   "reviewCount": 5572,
    "releaseDate": "2017 年 3 月 28 日",
    "releaseTs": 1490659200000,
    "platforms": [
@@ -3207,27 +3330,6 @@
    "inWishlist": true
   },
   {
-   "appid": 3481460,
-   "name": "深岩银河 - 碎颅者皮肤包",
-   "discountPercent": 50,
-   "finalPrice": 21,
-   "originalPrice": 42,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 98,
-   "reviewCount": 342,
-   "releaseDate": "2025 年 2 月 27 日",
-   "releaseTs": 1740614400000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3481460/ab6bed0b9f5e17a91f93c2da1e777840a2676291/capsule_231x87.jpg?t=1772707056",
-   "tier": "C",
-   "score": 63.4,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 374320,
    "name": "DARK SOULS™ III",
    "discountPercent": 50,
@@ -3236,7 +3338,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 94,
-   "reviewCount": 67792,
+   "reviewCount": 67803,
    "releaseDate": "2016 年 4 月 11 日",
    "releaseTs": 1460332800000,
    "platforms": [
@@ -3257,7 +3359,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 95,
-   "reviewCount": 1568,
+   "reviewCount": 1569,
    "releaseDate": "2026 年 4 月 23 日",
    "releaseTs": 1776902400000,
    "platforms": [
@@ -3265,53 +3367,11 @@
     "mac",
     "linux"
    ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2162800/df2dcbded2b27cbf548e1e970667bbbd02b4f1bf/capsule_231x87_schinese.jpg?t=1788787557",
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2162800/df2dcbded2b27cbf548e1e970667bbbd02b4f1bf/capsule_231x87_schinese.jpg?t=1796593567",
    "tier": "C",
    "score": 63,
    "alreadyOwned": false,
    "inWishlist": true
-  },
-  {
-   "appid": 1003590,
-   "name": "Tetris® Effect: Connected",
-   "discountPercent": 50,
-   "finalPrice": 58,
-   "originalPrice": 116,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 96,
-   "reviewCount": 848,
-   "releaseDate": "2021 年 8 月 17 日",
-   "releaseTs": 1629158400000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1003590/164510c4fd8e3208ae7d3340c23c955d88db0e3d/capsule_231x87.jpg?t=1774036904",
-   "tier": "C",
-   "score": 63,
-   "alreadyOwned": false,
-   "inWishlist": true
-  },
-  {
-   "appid": 2701700,
-   "name": "Maestro",
-   "discountPercent": 50,
-   "finalPrice": 46,
-   "originalPrice": 92,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 96,
-   "reviewCount": 589,
-   "releaseDate": "2024 年 10 月 22 日",
-   "releaseTs": 1729555200000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2701700/2f9b1242c61fc17830d360037cfe296f94788120/capsule_231x87.jpg?t=1787254530",
-   "tier": "C",
-   "score": 62.7,
-   "alreadyOwned": false,
-   "inWishlist": false
   },
   {
    "appid": 1932640,
@@ -3322,7 +3382,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 94,
-   "reviewCount": 2150,
+   "reviewCount": 2154,
    "releaseDate": "2025 年 3 月 6 日",
    "releaseTs": 1741219200000,
    "platforms": [
@@ -3335,6 +3395,27 @@
    "inWishlist": false
   },
   {
+   "appid": 1018010,
+   "name": "Castlevania Anniversary Collection",
+   "discountPercent": 60,
+   "finalPrice": 28,
+   "originalPrice": 70,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 81,
+   "reviewCount": 1907,
+   "releaseDate": "2019 年 5 月 16 日",
+   "releaseTs": 1557964800000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1018010/capsule_231x87.jpg?t=1734546103",
+   "tier": "B",
+   "score": 61.8,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 2527390,
    "name": "Dead Rising Deluxe Remaster",
    "discountPercent": 60,
@@ -3343,7 +3424,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 3013,
+   "reviewCount": 3015,
    "releaseDate": "2024 年 9 月 18 日",
    "releaseTs": 1726617600000,
    "platforms": [
@@ -3356,24 +3437,25 @@
    "inWishlist": false
   },
   {
-   "appid": 2374190,
-   "name": "Nikoderiko: The Magical World — Director’s Cut",
-   "discountPercent": 60,
-   "finalPrice": 47.2,
-   "originalPrice": 118,
+   "appid": 2835570,
+   "name": "恶魔轮盘",
+   "discountPercent": 50,
+   "finalPrice": 6,
+   "originalPrice": 12,
    "currency": "CNY",
    "reviewSummary": "positive",
-   "reviewPct": 83,
-   "reviewCount": 357,
-   "releaseDate": "2024 年 12 月 5 日",
-   "releaseTs": 1733356800000,
+   "reviewPct": 91,
+   "reviewCount": 11263,
+   "releaseDate": "2024 年 4 月 4 日",
+   "releaseTs": 1712188800000,
    "platforms": [
-    "win"
+    "win",
+    "linux"
    ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2374190/be2f22197c3c95371cd1811eae07d5e546c43919/capsule_231x87.jpg?t=1796121973",
-   "tier": "B",
-   "score": 61.4,
-   "alreadyOwned": false,
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2835570/capsule_231x87_schinese.jpg?t=1783085442",
+   "tier": "C",
+   "score": 61.6,
+   "alreadyOwned": true,
    "inWishlist": false
   },
   {
@@ -3450,7 +3532,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 91,
-   "reviewCount": 2290,
+   "reviewCount": 2292,
    "releaseDate": "2021 年 9 月 23 日",
    "releaseTs": 1632355200000,
    "platforms": [
@@ -3471,7 +3553,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 3777,
+   "reviewCount": 3792,
    "releaseDate": "2026 年 10 月 20 日",
    "releaseTs": 1792454400000,
    "platforms": [
@@ -3515,7 +3597,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 2065,
+   "reviewCount": 2086,
    "releaseDate": "2026 年 10 月 8 日",
    "releaseTs": 1791417600000,
    "platforms": [
@@ -3557,7 +3639,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 62399,
+   "reviewCount": 62493,
    "releaseDate": "2025 年 3 月 4 日",
    "releaseTs": 1741046400000,
    "platforms": [
@@ -3567,6 +3649,27 @@
    "tier": "C",
    "score": 60.4,
    "alreadyOwned": true,
+   "inWishlist": false
+  },
+  {
+   "appid": 611790,
+   "name": "House Party",
+   "discountPercent": 55,
+   "finalPrice": 44.55,
+   "originalPrice": 99,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 83,
+   "reviewCount": 4563,
+   "releaseDate": "2022 年 7 月 15 日",
+   "releaseTs": 1657843200000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/611790/dda421ba13dd0dd4614ac6360eeaaaf01893a3cc/capsule_231x87_alt_assets_0.jpg?t=1788555209",
+   "tier": "C",
+   "score": 60.3,
+   "alreadyOwned": false,
    "inWishlist": false
   },
   {
@@ -3601,7 +3704,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 73,
-   "reviewCount": 462,
+   "reviewCount": 463,
    "releaseDate": "2018 年 1 月 16 日",
    "releaseTs": 1516060800000,
    "platforms": [
@@ -3643,7 +3746,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 88,
-   "reviewCount": 9708,
+   "reviewCount": 9720,
    "releaseDate": "2018 年 5 月 23 日",
    "releaseTs": 1527033600000,
    "platforms": [
@@ -3664,7 +3767,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 88,
-   "reviewCount": 5089,
+   "reviewCount": 5100,
    "releaseDate": "2026 年 5 月 26 日",
    "releaseTs": 1779753600000,
    "platforms": [
@@ -3685,7 +3788,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 88,
-   "reviewCount": 2550,
+   "reviewCount": 2553,
    "releaseDate": "2024 年 4 月 10 日",
    "releaseTs": 1712707200000,
    "platforms": [
@@ -3706,7 +3809,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 84,
-   "reviewCount": 736,
+   "reviewCount": 737,
    "releaseDate": "2019 年 6 月 25 日",
    "releaseTs": 1561420800000,
    "platforms": [
@@ -3748,7 +3851,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 7892,
+   "reviewCount": 7896,
    "releaseDate": "2023 年 3 月 13 日",
    "releaseTs": 1678665600000,
    "platforms": [
@@ -3828,6 +3931,27 @@
    "inWishlist": false
   },
   {
+   "appid": 1018020,
+   "name": "Contra Anniversary Collection",
+   "discountPercent": 60,
+   "finalPrice": 28,
+   "originalPrice": 70,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 76,
+   "reviewCount": 1216,
+   "releaseDate": "2019 年 6 月 11 日",
+   "releaseTs": 1560211200000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1018020/capsule_231x87.jpg?t=1747196462",
+   "tier": "B",
+   "score": 58.4,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 1657630,
    "name": "Slime Rancher 2",
    "discountPercent": 45,
@@ -3836,7 +3960,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 2989,
+   "reviewCount": 2993,
    "releaseDate": "2025 年 9 月 23 日",
    "releaseTs": 1758585600000,
    "platforms": [
@@ -3849,27 +3973,6 @@
    "inWishlist": false
   },
   {
-   "appid": 858940,
-   "name": "Flowers -Le volume sur ete-",
-   "discountPercent": 40,
-   "finalPrice": 42,
-   "originalPrice": 70,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 99,
-   "reviewCount": 1213,
-   "releaseDate": "2018 年 7 月 26 日",
-   "releaseTs": 1532563200000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/858940/capsule_231x87.jpg?t=1759495880",
-   "tier": "C",
-   "score": 58.2,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 2001120,
    "name": "双影奇境",
    "discountPercent": 40,
@@ -3878,7 +3981,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 39381,
+   "reviewCount": 39417,
    "releaseDate": "2025 年 3 月 6 日",
    "releaseTs": 1741219200000,
    "platforms": [
@@ -3899,7 +4002,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 91,
-   "reviewCount": 20712,
+   "reviewCount": 20714,
    "releaseDate": "2018 年 9 月 28 日",
    "releaseTs": 1538092800000,
    "platforms": [
@@ -3942,7 +4045,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 822,
+   "reviewCount": 823,
    "releaseDate": "2024 年 3 月 12 日",
    "releaseTs": 1710201600000,
    "platforms": [
@@ -3963,7 +4066,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 2094,
+   "reviewCount": 2098,
    "releaseDate": "2024 年 9 月 5 日",
    "releaseTs": 1725494400000,
    "platforms": [
@@ -3978,6 +4081,27 @@
    "inWishlist": false
   },
   {
+   "appid": 2608270,
+   "name": "静脉注射2",
+   "discountPercent": 50,
+   "finalPrice": 40,
+   "originalPrice": 80,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 88,
+   "reviewCount": 395,
+   "releaseDate": "2024 年 8 月 15 日",
+   "releaseTs": 1723680000000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2608270/5e4b9c9aa3a8a274b638525b67dcf8aaba6739b4/capsule_231x87_schinese.jpg?t=1790181443",
+   "tier": "C",
+   "score": 57.5,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 2663530,
    "name": "POOLS",
    "discountPercent": 40,
@@ -3986,7 +4110,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 97,
-   "reviewCount": 1216,
+   "reviewCount": 1217,
    "releaseDate": "2024 年 4 月 26 日",
    "releaseTs": 1714089600000,
    "platforms": [
@@ -4001,6 +4125,27 @@
    "inWishlist": false
   },
   {
+   "appid": 695680,
+   "name": "《猎人：荒野的召唤™》梅德韦泰嘉",
+   "discountPercent": 55,
+   "finalPrice": 13.95,
+   "originalPrice": 31,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 80,
+   "reviewCount": 750,
+   "releaseDate": "2017 年 10 月 17 日",
+   "releaseTs": 1508198400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/695680/capsule_231x87.jpg?t=1732105248",
+   "tier": "C",
+   "score": 56.8,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 2495100,
    "name": "Hello Kitty Island Adventure",
    "discountPercent": 50,
@@ -4009,7 +4154,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 351,
+   "reviewCount": 352,
    "releaseDate": "2025 年 1 月 30 日",
    "releaseTs": 1738195200000,
    "platforms": [
@@ -4030,7 +4175,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 94,
-   "reviewCount": 10915,
+   "reviewCount": 10920,
    "releaseDate": "2026 年 2 月 19 日",
    "releaseTs": 1771459200000,
    "platforms": [
@@ -4051,7 +4196,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 95,
-   "reviewCount": 1696,
+   "reviewCount": 1697,
    "releaseDate": "2024 年 9 月 5 日",
    "releaseTs": 1725494400000,
    "platforms": [
@@ -4072,7 +4217,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 14134,
+   "reviewCount": 14147,
    "releaseDate": "2026 年 2 月 26 日",
    "releaseTs": 1772064000000,
    "platforms": [
@@ -4136,7 +4281,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 81,
-   "reviewCount": 14010,
+   "reviewCount": 14018,
    "releaseDate": "2023 年 6 月 1 日",
    "releaseTs": 1685577600000,
    "platforms": [
@@ -4147,6 +4292,28 @@
    "score": 55.6,
    "alreadyOwned": false,
    "inWishlist": false
+  },
+  {
+   "appid": 2421410,
+   "name": "全网公敌2 新世界",
+   "discountPercent": 40,
+   "finalPrice": 40.8,
+   "originalPrice": 68,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 92,
+   "reviewCount": 4703,
+   "releaseDate": "2025 年 1 月 20 日",
+   "releaseTs": 1737331200000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2421410/8fa1cdbaf62b23ec726aea92b73288ae3f1c6ee4/capsule_231x87_schinese.jpg?t=1794449158",
+   "tier": "C",
+   "score": 55.2,
+   "alreadyOwned": false,
+   "inWishlist": true
   },
   {
    "appid": 2489330,
@@ -4171,6 +4338,28 @@
    "inWishlist": false
   },
   {
+   "appid": 3710840,
+   "name": "House Flipper Remastered Collection",
+   "discountPercent": 57,
+   "finalPrice": 109.2,
+   "originalPrice": 240,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 74,
+   "reviewCount": 1183,
+   "releaseDate": "2026 年 6 月 4 日",
+   "releaseTs": 1780531200000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3710840/515ba950291d8356aa7439b8c5740ce1df7edbe8/capsule_231x87.jpg?t=1796301669",
+   "tier": "C",
+   "score": 55.1,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 3511030,
    "name": "迷你舒适房间：Lo-Fi",
    "discountPercent": 40,
@@ -4179,7 +4368,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 94,
-   "reviewCount": 964,
+   "reviewCount": 965,
    "releaseDate": "2025 年 3 月 30 日",
    "releaseTs": 1743292800000,
    "platforms": [
@@ -4222,7 +4411,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 70,
-   "reviewCount": 1409,
+   "reviewCount": 1410,
    "releaseDate": "2024 年 8 月 8 日",
    "releaseTs": 1723075200000,
    "platforms": [
@@ -4235,27 +4424,6 @@
    "inWishlist": false
   },
   {
-   "appid": 452440,
-   "name": "Flowers -Le volume sur printemps-",
-   "discountPercent": 40,
-   "finalPrice": 40.8,
-   "originalPrice": 68,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 92,
-   "reviewCount": 1720,
-   "releaseDate": "2016 年 8 月 17 日",
-   "releaseTs": 1471392000000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/452440/capsule_231x87.jpg?t=1759495908",
-   "tier": "C",
-   "score": 54.3,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 1466060,
    "name": "污痕圣杯：阿瓦隆的陨落",
    "discountPercent": 50,
@@ -4264,7 +4432,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 1681,
+   "reviewCount": 1682,
    "releaseDate": "2025 年 5 月 23 日",
    "releaseTs": 1747958400000,
    "platforms": [
@@ -4292,6 +4460,28 @@
     "win"
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1546670/capsule_231x87.jpg?t=1772818201",
+   "tier": "C",
+   "score": 53.9,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 2561450,
+   "name": "铁岛深渊",
+   "discountPercent": 50,
+   "finalPrice": 30,
+   "originalPrice": 60,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 81,
+   "reviewCount": 758,
+   "releaseDate": "2024 年 8 月 15 日",
+   "releaseTs": 1723680000000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2561450/d79f09f5df15c48278d5e9ae1a741da31b8850b5/capsule_231x87_schinese.jpg?t=1734685205",
    "tier": "C",
    "score": 53.9,
    "alreadyOwned": false,
@@ -4327,7 +4517,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 78,
-   "reviewCount": 11801,
+   "reviewCount": 11809,
    "releaseDate": "2015 年 4 月 1 日",
    "releaseTs": 1427846400000,
    "platforms": [
@@ -4348,7 +4538,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 96,
-   "reviewCount": 1852,
+   "reviewCount": 1855,
    "releaseDate": "2018 年 5 月 17 日",
    "releaseTs": 1526515200000,
    "platforms": [
@@ -4369,7 +4559,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 71,
-   "reviewCount": 5341,
+   "reviewCount": 5353,
    "releaseDate": "2026 年 4 月 29 日",
    "releaseTs": 1777420800000,
    "platforms": [
@@ -4378,27 +4568,6 @@
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2904000/71c321da3952feb222286c12667aa5d07087f16e/capsule_231x87_alt_assets_5_schinese.jpg?t=1795623173",
    "tier": "C",
    "score": 53.1,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 750381,
-   "name": "Dead by Daylight - The Saw® Chapter",
-   "discountPercent": 50,
-   "finalPrice": 16.39,
-   "originalPrice": 32.78,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 78,
-   "reviewCount": 1479,
-   "releaseDate": "2018 年 1 月 23 日",
-   "releaseTs": 1516665600000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/750381/capsule_231x87.jpg?t=1715626152",
-   "tier": "C",
-   "score": 52.8,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -4432,7 +4601,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 350,
+   "reviewCount": 351,
    "releaseDate": "2025 年 10 月 21 日",
    "releaseTs": 1761004800000,
    "platforms": [
@@ -4474,7 +4643,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 79,
-   "reviewCount": 616,
+   "reviewCount": 617,
    "releaseDate": "2025 年 9 月 5 日",
    "releaseTs": 1757030400000,
    "platforms": [
@@ -4497,7 +4666,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 1640,
+   "reviewCount": 1641,
    "releaseDate": "2023 年 3 月 8 日",
    "releaseTs": 1678233600000,
    "platforms": [
@@ -4531,6 +4700,27 @@
    "inWishlist": false
   },
   {
+   "appid": 4064510,
+   "name": "MOLE",
+   "discountPercent": 35,
+   "finalPrice": 31.2,
+   "originalPrice": 48,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 97,
+   "reviewCount": 368,
+   "releaseDate": "2026 年 6 月 15 日",
+   "releaseTs": 1781481600000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4064510/49a44315e2f4f5bf302fd564287039e4663dd3e1/capsule_231x87_alt_assets_0.jpg?t=1793036499",
+   "tier": "C",
+   "score": 52.3,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 3357650,
    "name": "PRAGMATA",
    "discountPercent": 34,
@@ -4560,7 +4750,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 93,
-   "reviewCount": 3113,
+   "reviewCount": 3117,
    "releaseDate": "2016 年 5 月 13 日",
    "releaseTs": 1463097600000,
    "platforms": [
@@ -4573,27 +4763,6 @@
    "inWishlist": false
   },
   {
-   "appid": 5228920,
-   "name": "Brick by Brick: Tidy Up the Small Town!",
-   "discountPercent": 38,
-   "finalPrice": 20.46,
-   "originalPrice": 33,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 90,
-   "reviewCount": 1977,
-   "releaseDate": "2026 年 10 月 15 日",
-   "releaseTs": 1792022400000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5228920/999d76679b85624ff8d765b9f3e748073e3ee394/capsule_231x87.jpg?t=1796400799",
-   "tier": "C",
-   "score": 51.9,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 2407270,
    "name": "AI LIMIT 无限机兵",
    "discountPercent": 35,
@@ -4602,7 +4771,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 15645,
+   "reviewCount": 15648,
    "releaseDate": "2025 年 3 月 27 日",
    "releaseTs": 1743033600000,
    "platforms": [
@@ -4611,6 +4780,27 @@
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2407270/capsule_231x87.jpg?t=1795143596",
    "tier": "C",
    "score": 51.7,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 5228920,
+   "name": "Brick by Brick: Tidy Up the Small Town!",
+   "discountPercent": 38,
+   "finalPrice": 20.46,
+   "originalPrice": 33,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 89,
+   "reviewCount": 2008,
+   "releaseDate": "2026 年 10 月 15 日",
+   "releaseTs": 1792022400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5228920/999d76679b85624ff8d765b9f3e748073e3ee394/capsule_231x87.jpg?t=1796400799",
+   "tier": "C",
+   "score": 51.3,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -4644,7 +4834,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 1155,
+   "reviewCount": 1157,
    "releaseDate": "2025 年 9 月 30 日",
    "releaseTs": 1759190400000,
    "platforms": [
@@ -4665,7 +4855,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 85,
-   "reviewCount": 3772,
+   "reviewCount": 3774,
    "releaseDate": "2023 年 9 月 25 日",
    "releaseTs": 1695600000000,
    "platforms": [
@@ -4687,7 +4877,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 668,
+   "reviewCount": 675,
    "releaseDate": "2026 年 9 月 10 日",
    "releaseTs": 1788998400000,
    "platforms": [
@@ -4708,7 +4898,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 93,
-   "reviewCount": 416,
+   "reviewCount": 417,
    "releaseDate": "2026 年 3 月 3 日",
    "releaseTs": 1772496000000,
    "platforms": [
@@ -4729,7 +4919,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 75,
-   "reviewCount": 861,
+   "reviewCount": 862,
    "releaseDate": "2024 年 5 月 7 日",
    "releaseTs": 1715040000000,
    "platforms": [
@@ -4752,7 +4942,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 85,
-   "reviewCount": 487,
+   "reviewCount": 489,
    "releaseDate": "2026 年 4 月 23 日",
    "releaseTs": 1776902400000,
    "platforms": [
@@ -4880,7 +5070,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 83,
-   "reviewCount": 2100,
+   "reviewCount": 2109,
    "releaseDate": "2025 年 9 月 16 日",
    "releaseTs": 1757980800000,
    "platforms": [
@@ -4901,7 +5091,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 93,
-   "reviewCount": 11444,
+   "reviewCount": 11445,
    "releaseDate": "2024 年 9 月 10 日",
    "releaseTs": 1725926400000,
    "platforms": [
@@ -4922,7 +5112,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 18841,
+   "reviewCount": 18845,
    "releaseDate": "2024 年 1 月 31 日",
    "releaseTs": 1706659200000,
    "platforms": [
@@ -4986,7 +5176,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 106989,
+   "reviewCount": 107003,
    "releaseDate": "2026 年 7 月 9 日",
    "releaseTs": 1783555200000,
    "platforms": [
@@ -5007,7 +5197,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 80,
-   "reviewCount": 7111,
+   "reviewCount": 7115,
    "releaseDate": "2024 年 8 月 27 日",
    "releaseTs": 1724716800000,
    "platforms": [
@@ -5029,7 +5219,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 91,
-   "reviewCount": 23088,
+   "reviewCount": 23093,
    "releaseDate": "2020 年 9 月 18 日",
    "releaseTs": 1600387200000,
    "platforms": [
@@ -5042,6 +5232,27 @@
    "inWishlist": true
   },
   {
+   "appid": 5239830,
+   "name": "Zombie Apocalypse Together",
+   "discountPercent": 40,
+   "finalPrice": 9,
+   "originalPrice": 15,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 83,
+   "reviewCount": 370,
+   "releaseDate": "2026 年 11 月 26 日",
+   "releaseTs": 1795651200000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5239830/a9bb80b39a7730d386cb436899c4f9a8defb77f7/capsule_231x87.jpg?t=1796462719",
+   "tier": "C",
+   "score": 47.5,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 3569420,
    "name": "链兽角斗",
    "discountPercent": 35,
@@ -5050,7 +5261,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 86,
-   "reviewCount": 1631,
+   "reviewCount": 1649,
    "releaseDate": "2026 年 10 月 15 日",
    "releaseTs": 1792022400000,
    "platforms": [
@@ -5094,7 +5305,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 96,
-   "reviewCount": 5372,
+   "reviewCount": 5375,
    "releaseDate": "2026 年 4 月 27 日",
    "releaseTs": 1777248000000,
    "platforms": [
@@ -5116,7 +5327,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 74,
-   "reviewCount": 1838,
+   "reviewCount": 1841,
    "releaseDate": "2026 年 10 月 28 日",
    "releaseTs": 1793145600000,
    "platforms": [
@@ -5171,27 +5382,6 @@
    "inWishlist": false
   },
   {
-   "appid": 5239830,
-   "name": "Zombie Apocalypse Together",
-   "discountPercent": 40,
-   "finalPrice": 9,
-   "originalPrice": 15,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 82,
-   "reviewCount": 336,
-   "releaseDate": "2026 年 11 月 26 日",
-   "releaseTs": 1795651200000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5239830/a9bb80b39a7730d386cb436899c4f9a8defb77f7/capsule_231x87.jpg?t=1796462719",
-   "tier": "C",
-   "score": 46.8,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 4160210,
    "name": "The Artisan of Glimmith",
    "discountPercent": 25,
@@ -5200,7 +5390,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 98,
-   "reviewCount": 801,
+   "reviewCount": 802,
    "releaseDate": "2026 年 3 月 17 日",
    "releaseTs": 1773705600000,
    "platforms": [
@@ -5221,7 +5411,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 79,
-   "reviewCount": 1924,
+   "reviewCount": 1927,
    "releaseDate": "2025 年 4 月 9 日",
    "releaseTs": 1744156800000,
    "platforms": [
@@ -5242,7 +5432,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 93,
-   "reviewCount": 359,
+   "reviewCount": 360,
    "releaseDate": "2026 年 5 月 22 日",
    "releaseTs": 1779408000000,
    "platforms": [
@@ -5263,7 +5453,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 86,
-   "reviewCount": 644,
+   "reviewCount": 645,
    "releaseDate": "2026 年 5 月 12 日",
    "releaseTs": 1778544000000,
    "platforms": [
@@ -5299,6 +5489,27 @@
    "inWishlist": false
   },
   {
+   "appid": 3196440,
+   "name": "度假咖啡厅模拟器",
+   "discountPercent": 30,
+   "finalPrice": 53.9,
+   "originalPrice": 77,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 91,
+   "reviewCount": 1071,
+   "releaseDate": "2026 年 8 月 20 日",
+   "releaseTs": 1787184000000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3196440/9b632cd075a4bfac4c38a8dab943e9a66b4dcd79/capsule_231x87_schinese.jpg?t=1790589409",
+   "tier": "C",
+   "score": 46.3,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 1732190,
    "name": "零 ～濡鸦之巫女～",
    "discountPercent": 40,
@@ -5320,28 +5531,6 @@
    "inWishlist": false
   },
   {
-   "appid": 1647220,
-   "name": "隐藏真探",
-   "discountPercent": 25,
-   "finalPrice": 54,
-   "originalPrice": 72,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 96,
-   "reviewCount": 1706,
-   "releaseDate": "2026 年 12 月 1 日",
-   "releaseTs": 1796083200000,
-   "platforms": [
-    "win",
-    "mac"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647220/b6fa4d3e6df2d898255641aa983efe74462eabb0/capsule_231x87_schinese.jpg?t=1796268485",
-   "tier": "C",
-   "score": 46.2,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 1649950,
    "name": "News Tower",
    "discountPercent": 35,
@@ -5350,7 +5539,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 86,
-   "reviewCount": 454,
+   "reviewCount": 455,
    "releaseDate": "2025 年 11 月 18 日",
    "releaseTs": 1763424000000,
    "platforms": [
@@ -5364,6 +5553,28 @@
    "inWishlist": false
   },
   {
+   "appid": 1647220,
+   "name": "隐藏真探",
+   "discountPercent": 25,
+   "finalPrice": 54,
+   "originalPrice": 72,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 95,
+   "reviewCount": 1760,
+   "releaseDate": "2026 年 12 月 1 日",
+   "releaseTs": 1796083200000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647220/b6fa4d3e6df2d898255641aa983efe74462eabb0/capsule_231x87_schinese.jpg?t=1796268485",
+   "tier": "C",
+   "score": 45.6,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 1602000,
    "name": "酒店建筑师 Hotel Architect",
    "discountPercent": 30,
@@ -5372,7 +5583,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 91,
-   "reviewCount": 532,
+   "reviewCount": 534,
    "releaseDate": "2026 年 5 月 14 日",
    "releaseTs": 1778716800000,
    "platforms": [
@@ -5385,28 +5596,6 @@
    "inWishlist": false
   },
   {
-   "appid": 4159680,
-   "name": "Barfender: CO-OP Bar Simulator",
-   "discountPercent": 25,
-   "finalPrice": 39,
-   "originalPrice": 52,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 97,
-   "reviewCount": 406,
-   "releaseDate": "2026 年 10 月 12 日",
-   "releaseTs": 1791763200000,
-   "platforms": [
-    "win",
-    "mac"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4159680/d3427805487140b739e4b626665d8a9c5a6446d5/capsule_231x87_alt_assets_9.jpg?t=1796216736",
-   "tier": "C",
-   "score": 45.4,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 2852190,
    "name": "Monster Hunter Stories 3: 命运双龙",
    "discountPercent": 45,
@@ -5415,7 +5604,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 71,
-   "reviewCount": 1817,
+   "reviewCount": 1818,
    "releaseDate": "2026 年 3 月 12 日",
    "releaseTs": 1773273600000,
    "platforms": [
@@ -5436,7 +5625,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 77,
-   "reviewCount": 1545,
+   "reviewCount": 1546,
    "releaseDate": "2025 年 1 月 31 日",
    "releaseTs": 1738281600000,
    "platforms": [
@@ -5457,7 +5646,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 72,
-   "reviewCount": 783,
+   "reviewCount": 784,
    "releaseDate": "2025 年 9 月 18 日",
    "releaseTs": 1758153600000,
    "platforms": [
@@ -5471,6 +5660,28 @@
    "inWishlist": false
   },
   {
+   "appid": 3003460,
+   "name": "枪豆人",
+   "discountPercent": 25,
+   "finalPrice": 26.25,
+   "originalPrice": 35,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 95,
+   "reviewCount": 797,
+   "releaseDate": "2025 年 8 月 7 日",
+   "releaseTs": 1754524800000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3003460/07343c1db643aaa61b0ed5601fe5ec34e2583ef2/capsule_231x87_schinese.jpg?t=1786090689",
+   "tier": "C",
+   "score": 44.9,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 2527500,
    "name": "米塔 MiSide",
    "discountPercent": 20,
@@ -5479,7 +5690,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 98,
-   "reviewCount": 42117,
+   "reviewCount": 42126,
    "releaseDate": "2024 年 12 月 10 日",
    "releaseTs": 1733788800000,
    "platforms": [
@@ -5500,7 +5711,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 98,
-   "reviewCount": 49929,
+   "reviewCount": 49932,
    "releaseDate": "2021 年 1 月 20 日",
    "releaseTs": 1611100800000,
    "platforms": [
@@ -5521,7 +5732,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 91,
-   "reviewCount": 3819,
+   "reviewCount": 3822,
    "releaseDate": "2026 年 4 月 20 日",
    "releaseTs": 1776643200000,
    "platforms": [
@@ -5542,7 +5753,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 82,
-   "reviewCount": 689,
+   "reviewCount": 690,
    "releaseDate": "2026 年 7 月 16 日",
    "releaseTs": 1784160000000,
    "platforms": [
@@ -5574,28 +5785,6 @@
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1594320/9658eff13963c70c805cae403f5fb4b5268e1351/capsule_231x87.jpg?t=1794024921",
    "tier": "C",
    "score": 43.8,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 5279840,
-   "name": "SCRAPSCRAP",
-   "discountPercent": 20,
-   "finalPrice": 22.4,
-   "originalPrice": 28,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 97,
-   "reviewCount": 2320,
-   "releaseDate": "2026 年 12 月 1 日",
-   "releaseTs": 1796083200000,
-   "platforms": [
-    "win",
-    "linux"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1796264987",
-   "tier": "C",
-   "score": 43.6,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -5650,7 +5839,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 81,
-   "reviewCount": 1293,
+   "reviewCount": 1294,
    "releaseDate": "2026 年 2 月 20 日",
    "releaseTs": 1771545600000,
    "platforms": [
@@ -5671,7 +5860,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 96,
-   "reviewCount": 1327,
+   "reviewCount": 1344,
    "releaseDate": "2026 年 10 月 13 日",
    "releaseTs": 1791849600000,
    "platforms": [
@@ -5684,6 +5873,28 @@
    "inWishlist": false
   },
   {
+   "appid": 4304900,
+   "name": "考古致富:挖出个博物馆",
+   "discountPercent": 20,
+   "finalPrice": 23.99,
+   "originalPrice": 29.99,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 96,
+   "reviewCount": 1070,
+   "releaseDate": "2026 年 10 月 19 日",
+   "releaseTs": 1792368000000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4304900/d7c4e23de2579552c1ae8a40995354cb91b97511/capsule_231x87_schinese.jpg?t=1795606571",
+   "tier": "C",
+   "score": 42.3,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 4019220,
    "name": "针影裁梦",
    "discountPercent": 20,
@@ -5692,7 +5903,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 95,
-   "reviewCount": 1781,
+   "reviewCount": 1797,
    "releaseDate": "2026 年 9 月 21 日",
    "releaseTs": 1789948800000,
    "platforms": [
@@ -5714,7 +5925,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 94,
-   "reviewCount": 2487,
+   "reviewCount": 2489,
    "releaseDate": "2026 年 4 月 30 日",
    "releaseTs": 1777507200000,
    "platforms": [
@@ -5748,28 +5959,6 @@
    "inWishlist": false
   },
   {
-   "appid": 5275590,
-   "name": "Dirt Town",
-   "discountPercent": 20,
-   "finalPrice": 69.6,
-   "originalPrice": 87,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 96,
-   "reviewCount": 701,
-   "releaseDate": "2026 年 12 月 4 日",
-   "releaseTs": 1796342400000,
-   "platforms": [
-    "win",
-    "mac"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg?t=1796392453",
-   "tier": "C",
-   "score": 41.9,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 4108000,
    "name": "机械狂欢",
    "discountPercent": 25,
@@ -5778,7 +5967,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 1403,
+   "reviewCount": 1407,
    "releaseDate": "2026 年 7 月 30 日",
    "releaseTs": 1785369600000,
    "platforms": [
@@ -5813,6 +6002,49 @@
    "inWishlist": false
   },
   {
+   "appid": 5275590,
+   "name": "Dirt Town",
+   "discountPercent": 20,
+   "finalPrice": 69.6,
+   "originalPrice": 87,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 95,
+   "reviewCount": 1124,
+   "releaseDate": "2026 年 12 月 4 日",
+   "releaseTs": 1796342400000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg?t=1796392453",
+   "tier": "C",
+   "score": 41.7,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 2825860,
+   "name": "The Sinking City 2",
+   "discountPercent": 30,
+   "finalPrice": 185.5,
+   "originalPrice": 265,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 82,
+   "reviewCount": 1864,
+   "releaseDate": "2026 年 8 月 18 日",
+   "releaseTs": 1787011200000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2825860/ed82cb1a0bfd2331c5bbcf297dba3e6a5635d56e/capsule_231x87.jpg?t=1793693279",
+   "tier": "C",
+   "score": 41.4,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 2527160,
    "name": "桌面探索者",
    "discountPercent": 25,
@@ -5821,7 +6053,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 432,
+   "reviewCount": 434,
    "releaseDate": "2026 年 7 月 17 日",
    "releaseTs": 1784246400000,
    "platforms": [
@@ -5877,6 +6109,27 @@
    "inWishlist": false
   },
   {
+   "appid": 5472080,
+   "name": "SHRED A BILLION",
+   "discountPercent": 20,
+   "finalPrice": 20,
+   "originalPrice": 25,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 96,
+   "reviewCount": 320,
+   "releaseDate": "2026 年 11 月 24 日",
+   "releaseTs": 1795478400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5472080/4241e6a58cf5461b96f9ed399e661fa16391d0fa/capsule_231x87.jpg?t=1796396945",
+   "tier": "C",
+   "score": 41.1,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 5052710,
    "name": "抱歉，只有我一个男嘉宾",
    "discountPercent": 20,
@@ -5885,7 +6138,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 95,
-   "reviewCount": 617,
+   "reviewCount": 622,
    "releaseDate": "2026 年 11 月 27 日",
    "releaseTs": 1795737600000,
    "platforms": [
@@ -5906,7 +6159,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 93,
-   "reviewCount": 2063,
+   "reviewCount": 2066,
    "releaseDate": "2026 年 1 月 11 日",
    "releaseTs": 1768089600000,
    "platforms": [
@@ -5915,6 +6168,27 @@
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842800/9c70fb727feb43ac3d7aaa0774eb4d21d37a892d/capsule_231x87.jpg?t=1785554656",
    "tier": "C",
    "score": 41.1,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 2004680,
+   "name": "沃德灵：共生 - 怪物进化射击游戏",
+   "discountPercent": 20,
+   "finalPrice": 74.4,
+   "originalPrice": 93,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 92,
+   "reviewCount": 3441,
+   "releaseDate": "2026 年 6 月 9 日",
+   "releaseTs": 1780963200000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2004680/a4fd0f21be5602464eacbcc44cd0a72f797b3b51/capsule_231x87_schinese.jpg?t=1795643217",
+   "tier": "C",
+   "score": 41,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -5948,7 +6222,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 77,
-   "reviewCount": 394,
+   "reviewCount": 418,
    "releaseDate": "2026 年 11 月 30 日",
    "releaseTs": 1795996800000,
    "platforms": [
@@ -5957,7 +6231,7 @@
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3509380/80bcde10866e8d9cd754da306f1f117af4a12e61/capsule_231x87_schinese.jpg?t=1796051909",
    "tier": "C",
-   "score": 40.4,
+   "score": 40.5,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -5970,7 +6244,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 1875,
+   "reviewCount": 1878,
    "releaseDate": "2025 年 4 月 19 日",
    "releaseTs": 1745020800000,
    "platforms": [
@@ -5992,7 +6266,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 92,
-   "reviewCount": 1506,
+   "reviewCount": 1510,
    "releaseDate": "2026 年 7 月 29 日",
    "releaseTs": 1785283200000,
    "platforms": [
@@ -6000,6 +6274,27 @@
     "mac"
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4421010/96bef07a0c0c858242eabba0473e6badac2e7cc9/capsule_231x87_schinese.jpg?t=1794767688",
+   "tier": "C",
+   "score": 40.2,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 1799840,
+   "name": "Queen’s Domain | 女王魔域",
+   "discountPercent": 20,
+   "finalPrice": 56,
+   "originalPrice": 70,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 92,
+   "reviewCount": 1513,
+   "releaseDate": "2026 年 10 月 30 日",
+   "releaseTs": 1793318400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/708a6935bf0be5d74969fe27c3c538a7ef3f4af8/capsule_231x87_schinese.jpg?t=1796296483",
    "tier": "C",
    "score": 40.2,
    "alreadyOwned": false,
@@ -6023,27 +6318,6 @@
     "linux"
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1708680/capsule_231x87.jpg?t=1787298111",
-   "tier": "C",
-   "score": 40,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 2967950,
-   "name": "The Witch's Bakery",
-   "discountPercent": 20,
-   "finalPrice": 56,
-   "originalPrice": 70,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 93,
-   "reviewCount": 679,
-   "releaseDate": "2026 年 10 月 14 日",
-   "releaseTs": 1791936000000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2967950/af8db0d80cbbaed8db31580689945d9abaa904aa/capsule_231x87.jpg?t=1796144538",
    "tier": "C",
    "score": 40,
    "alreadyOwned": false,
@@ -6079,7 +6353,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 71,
-   "reviewCount": 2290,
+   "reviewCount": 2300,
    "releaseDate": "2026 年 10 月 9 日",
    "releaseTs": 1791504000000,
    "platforms": [
@@ -6100,7 +6374,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 317,
+   "reviewCount": 318,
    "releaseDate": "2026 年 7 月 31 日",
    "releaseTs": 1785456000000,
    "platforms": [
@@ -6142,7 +6416,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 11735,
+   "reviewCount": 11741,
    "releaseDate": "2024 年 6 月 19 日",
    "releaseTs": 1718755200000,
    "platforms": [
@@ -6163,7 +6437,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 6086,
+   "reviewCount": 6096,
    "releaseDate": "2025 年 10 月 22 日",
    "releaseTs": 1761091200000,
    "platforms": [
@@ -6184,7 +6458,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 77,
-   "reviewCount": 5914,
+   "reviewCount": 5916,
    "releaseDate": "2026 年 2 月 10 日",
    "releaseTs": 1770681600000,
    "platforms": [
@@ -6193,27 +6467,6 @@
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/b00ca313f3ac970c3e412280ecc8a5ed65813a0e/capsule_231x87.jpg?t=1788661023",
    "tier": "C",
    "score": 39.2,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 2490960,
-   "name": "驱灵天师",
-   "discountPercent": 38,
-   "finalPrice": 48.36,
-   "originalPrice": 78,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 71,
-   "reviewCount": 430,
-   "releaseDate": "2026 年 10 月 12 日",
-   "releaseTs": 1791763200000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2490960/8b0982e6b971405966835cacf3cb25d7e5d5108e/capsule_231x87.jpg?t=1795578034",
-   "tier": "C",
-   "score": 39,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -6247,7 +6500,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 86,
-   "reviewCount": 380,
+   "reviewCount": 382,
    "releaseDate": "2026 年 10 月 8 日",
    "releaseTs": 1791417600000,
    "platforms": [
@@ -6268,7 +6521,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 91,
-   "reviewCount": 643,
+   "reviewCount": 648,
    "releaseDate": "2026 年 9 月 25 日",
    "releaseTs": 1790294400000,
    "platforms": [
@@ -6277,6 +6530,28 @@
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4260270/c9de68762b702f62b0c2e0b7bd6d4c5f0715f05b/capsule_231x87_schinese.jpg?t=1790391557",
    "tier": "C",
    "score": 38.8,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 4414620,
+   "name": "Book Nook",
+   "discountPercent": 20,
+   "finalPrice": 31.2,
+   "originalPrice": 39,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 92,
+   "reviewCount": 315,
+   "releaseDate": "2026 年 12 月 1 日",
+   "releaseTs": 1796083200000,
+   "platforms": [
+    "win",
+    "mac"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4414620/20729a45d3049f529c480ee6705fcec9bfe44c88/capsule_231x87.jpg?t=1796252262",
+   "tier": "C",
+   "score": 38.7,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -6310,7 +6585,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 78,
-   "reviewCount": 983,
+   "reviewCount": 984,
    "releaseDate": "2026 年 3 月 31 日",
    "releaseTs": 1774915200000,
    "platforms": [
@@ -6332,7 +6607,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 6426,
+   "reviewCount": 6428,
    "releaseDate": "2026 年 9 月 23 日",
    "releaseTs": 1790121600000,
    "platforms": [
@@ -6353,7 +6628,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 87,
-   "reviewCount": 9129,
+   "reviewCount": 9162,
    "releaseDate": "2026 年 10 月 6 日",
    "releaseTs": 1791244800000,
    "platforms": [
@@ -6374,7 +6649,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 1022,
+   "reviewCount": 1023,
    "releaseDate": "2025 年 6 月 17 日",
    "releaseTs": 1750118400000,
    "platforms": [
@@ -6397,7 +6672,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 84,
-   "reviewCount": 2571,
+   "reviewCount": 2572,
    "releaseDate": "2024 年 8 月 30 日",
    "releaseTs": 1724976000000,
    "platforms": [
@@ -6418,7 +6693,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 90,
-   "reviewCount": 428,
+   "reviewCount": 430,
    "releaseDate": "2026 年 2 月 5 日",
    "releaseTs": 1770249600000,
    "platforms": [
@@ -6452,6 +6727,27 @@
    "inWishlist": false
   },
   {
+   "appid": 2870790,
+   "name": "浣熊模拟器 / Dumpster Gang",
+   "discountPercent": 15,
+   "finalPrice": 29.75,
+   "originalPrice": 35,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 95,
+   "reviewCount": 676,
+   "releaseDate": "2026 年 12 月 3 日",
+   "releaseTs": 1796256000000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1584808369135743bef92cfb1f41307703550f6a/capsule_231x87_schinese.jpg?t=1796397053",
+   "tier": "C",
+   "score": 37.7,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 3224600,
    "name": "Am I Nima",
    "discountPercent": 10,
@@ -6460,7 +6756,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 98,
-   "reviewCount": 2682,
+   "reviewCount": 2897,
    "releaseDate": "2026 年 11 月 27 日",
    "releaseTs": 1795737600000,
    "platforms": [
@@ -6468,7 +6764,7 @@
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/f915f0c7efe298a1939f38ff832dbadf7750a496/capsule_231x87.jpg?t=1795801195",
    "tier": "C",
-   "score": 37.3,
+   "score": 37.4,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -6481,7 +6777,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 75,
-   "reviewCount": 2109,
+   "reviewCount": 2110,
    "releaseDate": "2026 年 5 月 11 日",
    "releaseTs": 1778457600000,
    "platforms": [
@@ -6502,7 +6798,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 89,
-   "reviewCount": 498,
+   "reviewCount": 497,
    "releaseDate": "2026 年 5 月 5 日",
    "releaseTs": 1777939200000,
    "platforms": [
@@ -6515,70 +6811,6 @@
    "inWishlist": false
   },
   {
-   "appid": 2418520,
-   "name": "Farm Together 2",
-   "discountPercent": 25,
-   "finalPrice": 70.2,
-   "originalPrice": 93.6,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 83,
-   "reviewCount": 526,
-   "releaseDate": "2025 年 5 月 30 日",
-   "releaseTs": 1748563200000,
-   "platforms": [
-    "win",
-    "mac"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2418520/bf1c6e251aa3099cc089d098e42b8e19f97544ac/capsule_231x87.jpg?t=1795449785",
-   "tier": "C",
-   "score": 37.3,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 1913120,
-   "name": "Tears of Metal",
-   "discountPercent": 20,
-   "finalPrice": 74.4,
-   "originalPrice": 93,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 86,
-   "reviewCount": 2789,
-   "releaseDate": "2026 年 7 月 22 日",
-   "releaseTs": 1784678400000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1913120/8edbe14330ddf815e60c7a410aae440dff961270/capsule_231x87.jpg?t=1791307030",
-   "tier": "C",
-   "score": 37.2,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 5165390,
-   "name": "HOOD",
-   "discountPercent": 20,
-   "finalPrice": 22.4,
-   "originalPrice": 28,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 88,
-   "reviewCount": 717,
-   "releaseDate": "2026 年 11 月 27 日",
-   "releaseTs": 1795737600000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5165390/1b653ce55d659a41c614ecb23578f4ec138c600f/capsule_231x87.jpg?t=1796150865",
-   "tier": "C",
-   "score": 37.1,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 1903340,
    "name": "光与影：33号远征队",
    "discountPercent": 20,
@@ -6587,7 +6819,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 85,
-   "reviewCount": 23968,
+   "reviewCount": 23977,
    "releaseDate": "2025 年 4 月 24 日",
    "releaseTs": 1745452800000,
    "platforms": [
@@ -6600,23 +6832,44 @@
    "inWishlist": true
   },
   {
-   "appid": 2870790,
-   "name": "浣熊模拟器 / Dumpster Gang",
-   "discountPercent": 15,
-   "finalPrice": 29.75,
-   "originalPrice": 35,
+   "appid": 2638890,
+   "name": "鬼武者 Way of the Sword",
+   "discountPercent": 20,
+   "finalPrice": 238.4,
+   "originalPrice": 298,
    "currency": "CNY",
    "reviewSummary": "positive",
-   "reviewPct": 94,
-   "reviewCount": 466,
-   "releaseDate": "2026 年 12 月 3 日",
-   "releaseTs": 1796256000000,
+   "reviewPct": 85,
+   "reviewCount": 6560,
+   "releaseDate": "2026 年 9 月 3 日",
+   "releaseTs": 1788393600000,
    "platforms": [
     "win"
    ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1584808369135743bef92cfb1f41307703550f6a/capsule_231x87_schinese.jpg?t=1796397053",
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/4aa8bcfcb20173a0250f03ee15473abece15f6b0/capsule_231x87.jpg?t=1794985748",
    "tier": "C",
-   "score": 36.8,
+   "score": 37,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 2195120,
+   "name": "Go-Go Town!",
+   "discountPercent": 20,
+   "finalPrice": 79.19,
+   "originalPrice": 98.99,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 88,
+   "reviewCount": 576,
+   "releaseDate": "2026 年 7 月 16 日",
+   "releaseTs": 1784160000000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2195120/bf14bb60cc213a4f1ebb1f1981e4ed1e19238e89/capsule_231x87_alt_assets_5.jpg?t=1789448180",
+   "tier": "C",
+   "score": 36.9,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -6629,7 +6882,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 75,
-   "reviewCount": 1054,
+   "reviewCount": 1063,
    "releaseDate": "2025 年 11 月 19 日",
    "releaseTs": 1763510400000,
    "platforms": [
@@ -6642,27 +6895,6 @@
    "inWishlist": false
   },
   {
-   "appid": 2638890,
-   "name": "鬼武者 Way of the Sword",
-   "discountPercent": 20,
-   "finalPrice": 238.4,
-   "originalPrice": 298,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 84,
-   "reviewCount": 6555,
-   "releaseDate": "2026 年 9 月 3 日",
-   "releaseTs": 1788393600000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/4aa8bcfcb20173a0250f03ee15473abece15f6b0/capsule_231x87.jpg?t=1794985748",
-   "tier": "C",
-   "score": 36.4,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 1991040,
    "name": "学生时代",
    "discountPercent": 25,
@@ -6671,13 +6903,34 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 78,
-   "reviewCount": 6022,
+   "reviewCount": 6026,
    "releaseDate": "2026 年 1 月 28 日",
    "releaseTs": 1769558400000,
    "platforms": [
     "win"
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1991040/06a56a79b24250abd25f0776160d8fdb5b406d8a/capsule_231x87_schinese.jpg?t=1787022047",
+   "tier": "C",
+   "score": 36.3,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 2808550,
+   "name": "Sudden Strike 5",
+   "discountPercent": 30,
+   "finalPrice": 209.3,
+   "originalPrice": 299,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 75,
+   "reviewCount": 739,
+   "releaseDate": "2026 年 4 月 23 日",
+   "releaseTs": 1776902400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2808550/b5cb2ffa14cb80c59764619511b6eb52aff35377/capsule_231x87.jpg?t=1790060517",
    "tier": "C",
    "score": 36.3,
    "alreadyOwned": false,
@@ -6692,7 +6945,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 98,
-   "reviewCount": 560,
+   "reviewCount": 665,
    "releaseDate": "2026 年 12 月 1 日",
    "releaseTs": 1796083200000,
    "platforms": [
@@ -6701,7 +6954,7 @@
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2849750/facc108db6f82238d5e4b30beb723c4daea64979/capsule_231x87.jpg?t=1796145890",
    "tier": "C",
-   "score": 35.8,
+   "score": 36,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -6714,7 +6967,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 74,
-   "reviewCount": 601,
+   "reviewCount": 602,
    "releaseDate": "2026 年 2 月 3 日",
    "releaseTs": 1770076800000,
    "platforms": [
@@ -6722,6 +6975,27 @@
     "mac"
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3834090/572e23522fedc8be0b352d3556f0119e1ca077ea/capsule_231x87.jpg?t=1787811589",
+   "tier": "C",
+   "score": 35.5,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
+   "appid": 3039500,
+   "name": "万象群侠传",
+   "discountPercent": 20,
+   "finalPrice": 28.8,
+   "originalPrice": 36,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 85,
+   "reviewCount": 944,
+   "releaseDate": "2026 年 1 月 22 日",
+   "releaseTs": 1769040000000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3039500/e2eb687077934fb8baa65e9e3589cf8568bf545a/capsule_231x87_schinese.jpg?t=1796571060",
    "tier": "C",
    "score": 35.5,
    "alreadyOwned": false,
@@ -6736,7 +7010,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 83,
-   "reviewCount": 3030,
+   "reviewCount": 3039,
    "releaseDate": "2026 年 3 月 30 日",
    "releaseTs": 1774828800000,
    "platforms": [
@@ -6749,29 +7023,6 @@
    "inWishlist": false
   },
   {
-   "appid": 3075410,
-   "name": "命运之手：人各有命",
-   "discountPercent": 25,
-   "finalPrice": 36,
-   "originalPrice": 48,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 80,
-   "reviewCount": 355,
-   "releaseDate": "2026 年 7 月 22 日",
-   "releaseTs": 1784678400000,
-   "platforms": [
-    "win",
-    "mac",
-    "linux"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3075410/23ea1d0f25846c0f6bb79908a2ea8441674ad4f5/capsule_231x87_alt_assets_0_schinese.jpg?t=1796436481",
-   "tier": "C",
-   "score": 35.1,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 4922070,
    "name": "查无此人",
    "discountPercent": 10,
@@ -6779,8 +7030,8 @@
    "originalPrice": 26,
    "currency": "CNY",
    "reviewSummary": "positive",
-   "reviewPct": 96,
-   "reviewCount": 391,
+   "reviewPct": 95,
+   "reviewCount": 602,
    "releaseDate": "2026 年 12 月 3 日",
    "releaseTs": 1796256000000,
    "platforms": [
@@ -6789,7 +7040,7 @@
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/8d201c7f63e0cfda172060ed79f160c8e57dd13f/capsule_231x87_schinese.jpg?t=1796348861",
    "tier": "C",
-   "score": 34.3,
+   "score": 34.1,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -6846,7 +7097,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 81,
-   "reviewCount": 1350,
+   "reviewCount": 1354,
    "releaseDate": "2026 年 8 月 11 日",
    "releaseTs": 1786406400000,
    "platforms": [
@@ -6867,7 +7118,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 79,
-   "reviewCount": 6524,
+   "reviewCount": 6556,
    "releaseDate": "2026 年 10 月 15 日",
    "releaseTs": 1792022400000,
    "platforms": [
@@ -6880,24 +7131,24 @@
    "inWishlist": false
   },
   {
-   "appid": 2598510,
-   "name": "Darkest Dungeon® II: The Binding Blade",
-   "discountPercent": 25,
-   "finalPrice": 26.25,
-   "originalPrice": 35,
+   "appid": 5152560,
+   "name": "Quadrillion Carrots",
+   "discountPercent": 15,
+   "finalPrice": 18.7,
+   "originalPrice": 22,
    "currency": "CNY",
    "reviewSummary": "positive",
-   "reviewPct": 75,
-   "reviewCount": 485,
-   "releaseDate": "2023 年 12 月 11 日",
-   "releaseTs": 1702252800000,
+   "reviewPct": 87,
+   "reviewCount": 779,
+   "releaseDate": "2026 年 12 月 3 日",
+   "releaseTs": 1796256000000,
    "platforms": [
     "win",
-    "mac"
+    "linux"
    ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2598510/1b2c26c0a69db8535c993c10e3b1fb2c780938a1/capsule_231x87.jpg?t=1783941509",
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5152560/da088077f9673af0d03530dd13741d65fd6f4166/capsule_231x87.jpg?t=1796482172",
    "tier": "C",
-   "score": 32.4,
+   "score": 33.1,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -6910,7 +7161,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 78,
-   "reviewCount": 2835,
+   "reviewCount": 2839,
    "releaseDate": "2026 年 7 月 22 日",
    "releaseTs": 1784678400000,
    "platforms": [
@@ -6923,6 +7174,27 @@
    "inWishlist": false
   },
   {
+   "appid": 5427110,
+   "name": "Lost Bitcoin",
+   "discountPercent": 20,
+   "finalPrice": 22.4,
+   "originalPrice": 28,
+   "currency": "CNY",
+   "reviewSummary": "positive",
+   "reviewPct": 80,
+   "reviewCount": 681,
+   "releaseDate": "2026 年 12 月 4 日",
+   "releaseTs": 1796342400000,
+   "platforms": [
+    "win"
+   ],
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5427110/555822e00b185bc454f5404a39b51817ed295516/capsule_231x87.jpg?t=1796594132",
+   "tier": "C",
+   "score": 32.2,
+   "alreadyOwned": false,
+   "inWishlist": false
+  },
+  {
    "appid": 3751260,
    "name": "The Blood of Dawnwalker 黎明行者之血",
    "discountPercent": 20,
@@ -6931,7 +7203,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 78,
-   "reviewCount": 1277,
+   "reviewCount": 1278,
    "releaseDate": "2026 年 9 月 2 日",
    "releaseTs": 1788307200000,
    "platforms": [
@@ -6944,92 +7216,6 @@
    "inWishlist": true
   },
   {
-   "appid": 5427110,
-   "name": "Lost Bitcoin",
-   "discountPercent": 20,
-   "finalPrice": 22.4,
-   "originalPrice": 28,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 79,
-   "reviewCount": 324,
-   "releaseDate": "2026 年 12 月 4 日",
-   "releaseTs": 1796342400000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5427110/555822e00b185bc454f5404a39b51817ed295516/capsule_231x87.jpg?t=1796397098",
-   "tier": "C",
-   "score": 30.9,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 5152560,
-   "name": "Quadrillion Carrots",
-   "discountPercent": 15,
-   "finalPrice": 18.7,
-   "originalPrice": 22,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 84,
-   "reviewCount": 505,
-   "releaseDate": "2026 年 12 月 3 日",
-   "releaseTs": 1796256000000,
-   "platforms": [
-    "win",
-    "linux"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5152560/da088077f9673af0d03530dd13741d65fd6f4166/capsule_231x87.jpg?t=1796482172",
-   "tier": "C",
-   "score": 30.8,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 3205310,
-   "name": "Darkest Dungeon® II: Inhuman Bondage",
-   "discountPercent": 25,
-   "finalPrice": 26.25,
-   "originalPrice": 35,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 73,
-   "reviewCount": 301,
-   "releaseDate": "2025 年 1 月 27 日",
-   "releaseTs": 1737936000000,
-   "platforms": [
-    "win",
-    "mac"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3205310/40dcaba8bc7b403d551eeecd4be0b1adfe9996c6/capsule_231x87.jpg?t=1783981271",
-   "tier": "C",
-   "score": 30.8,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
-   "appid": 2747330,
-   "name": "Species: Unknown",
-   "discountPercent": 20,
-   "finalPrice": 33.6,
-   "originalPrice": 42,
-   "currency": "CNY",
-   "reviewSummary": "positive",
-   "reviewPct": 78,
-   "reviewCount": 338,
-   "releaseDate": "2025 年 10 月 23 日",
-   "releaseTs": 1761177600000,
-   "platforms": [
-    "win"
-   ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2747330/bda34030a39cabb49f8a238b3733a1adb02a8d7c/capsule_231x87.jpg?t=1793637302",
-   "tier": "C",
-   "score": 30.4,
-   "alreadyOwned": false,
-   "inWishlist": false
-  },
-  {
    "appid": 2863680,
    "name": "归零巡礼：亡谍镇魂曲",
    "discountPercent": 20,
@@ -7038,7 +7224,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 76,
-   "reviewCount": 427,
+   "reviewCount": 428,
    "releaseDate": "2026 年 5 月 21 日",
    "releaseTs": 1779321600000,
    "platforms": [
@@ -7059,7 +7245,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 71,
-   "reviewCount": 4581,
+   "reviewCount": 4584,
    "releaseDate": "2026 年 10 月 15 日",
    "releaseTs": 1792022400000,
    "platforms": [
@@ -7081,7 +7267,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 72,
-   "reviewCount": 1903,
+   "reviewCount": 1904,
    "releaseDate": "2026 年 5 月 27 日",
    "releaseTs": 1779840000000,
    "platforms": [
@@ -7101,8 +7287,8 @@
    "originalPrice": 168,
    "currency": "CNY",
    "reviewSummary": "positive",
-   "reviewPct": 75,
-   "reviewCount": 1984,
+   "reviewPct": 74,
+   "reviewCount": 2475,
    "releaseDate": "2026 年 12 月 3 日",
    "releaseTs": 1796256000000,
    "platforms": [
@@ -7110,7 +7296,7 @@
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg?t=1796336786",
    "tier": "C",
-   "score": 23.3,
+   "score": 22.9,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -7123,7 +7309,7 @@
    "currency": "CNY",
    "reviewSummary": "positive",
    "reviewPct": 70,
-   "reviewCount": 315,
+   "reviewCount": 368,
    "releaseDate": "2026 年 12 月 1 日",
    "releaseTs": 1796083200000,
    "platforms": [
@@ -7131,7 +7317,7 @@
    ],
    "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796310992",
    "tier": "C",
-   "score": 22,
+   "score": 22.1,
    "alreadyOwned": false,
    "inWishlist": false
   },
@@ -7157,21 +7343,21 @@
    "inWishlist": false
   },
   {
-   "appid": 4459420,
-   "name": "月红神姬柯妮莉亚",
+   "appid": 5582420,
+   "name": "采光所有棉花！",
    "discountPercent": 10,
-   "finalPrice": 52.2,
-   "originalPrice": 58,
+   "finalPrice": 17.1,
+   "originalPrice": 19,
    "currency": "CNY",
    "reviewSummary": null,
    "reviewPct": null,
    "reviewCount": null,
-   "releaseDate": "2026 年 12 月 4 日",
-   "releaseTs": 1796342400000,
+   "releaseDate": "2026 年 12 月 3 日",
+   "releaseTs": 1796256000000,
    "platforms": [
     "win"
    ],
-   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4459420/601fd3c8080d5df2178073bb5bbdaa5ded1efb66/capsule_231x87_schinese.jpg?t=1796485491",
+   "tinyImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5582420/ae9c16dffb35fa058700fe3f771280e0a63b3c8a/capsule_231x87.jpg?t=1796331836",
    "tier": "C",
    "score": -29,
    "alreadyOwned": false,
